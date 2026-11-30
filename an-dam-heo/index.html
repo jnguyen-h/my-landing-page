@@ -163,8 +163,8 @@ footer{color:var(--mute);font-size:14px}
 
 <section class="band" style="background:var(--orsoft)"><div class="wrap">
   <h2>Những điều mình đã giả định</h2>
-  <p class="as">Heo uống sữa công thức hoàn toàn, 3 cữ: sáng dậy, sau giấc trưa và trước khi ngủ. Cữ giữa sáng được thay bằng bữa phụ.</p>
-  <p class="as">Heo dậy khoảng 6:30, ngủ 2 giấc ngày và ngủ đêm khoảng 20:00. Nếu giờ khác, dời cả lịch theo.</p>
+  <p class="as">Heo uống sữa công thức hoàn toàn, 3 cữ: lúc mới dậy, sau giấc chiều và trước khi ngủ đêm.</p>
+  <p class="as">Heo dậy trong khoảng 7:30–8:00 (lịch lấy mốc 7:45), ngủ 2 giấc ngày và ngủ đêm khoảng 20:30. Dậy sớm hay muộn hơn thì dời cả lịch theo.</p>
   <p class="as">Lượng mỗi bữa (khoảng 150–200 g thức ăn, 25–40 g đạm) là mức tham khảo. Với BLW, bé tự quyết ăn bao nhiêu, cha mẹ quyết cho ăn món gì và lúc nào.</p>
   <p class="as">Tuần 1 bắt đầu thứ Hai 30/11/2026. Trang tự chọn tuần hiện tại theo ngày, hết tuần 4 thì quay lại tuần 1.</p>
   <p class="as">Mỗi tuần có 1 bữa mềm (súp hoặc cháo đặc) để bé tập tự xúc bằng thìa múc sẵn. Bỏ bữa này nếu nhà không muốn cho ăn cháo.</p>
@@ -212,7 +212,7 @@ function render(){
  document.getElementById('wk-title').textContent='Thực đơn tuần '+(wk+1);
  document.getElementById('wk-dates').textContent='Từ '+fmt(s0)+' đến '+fmt(s1)+'. Bấm vào món để xem công thức. Trái cây tuần này: '+F.join(', ')+'.';
  document.getElementById('rc-title').textContent='Công thức tuần '+(wk+1);
- const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>10:30</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}"><img src="${pic(r.img)}" alt=""><div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
+ const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>10:00</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}"><img src="${pic(r.img)}" alt=""><div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
  document.getElementById('days').innerHTML=PAT.map((p,d)=>{const mk=x=>x==='s'?W.s:W.m[x];const fr=F[d%2].charAt(0).toUpperCase()+F[d%2].slice(1);const snack=d%2?`${fr} + sữa chua không đường`:fr;
   return `<div class="day ${wk===curW&&d===curD?'today':''}"><h3>${DAYN[d]}<em>${wk===curW&&d===curD?'hôm nay':''}</em></h3>${row('Sáng',W.b[d%2])}${row('Trưa',mk(p[0]))}${row('Bữa phụ',null,snack)}${row('Tối',mk(p[1]))}</div>`}).join('');
  document.getElementById('recipes').innerHTML=all.map(k=>card('r-'+k,R[k])).join('');
