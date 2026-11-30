@@ -8,13 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday, tender: a parent's kitchen plan
-   IDEA the fridge meal card: a week of finger-food plates, one tap to the recipe
-   PICTURE this week's real dish photos as a tray mosaic under the title
-   COLOUR white ground, pumpkin orange leads, leaf green supports, tomato red for warnings
+/* VOICE everyday, tender and playful: a baby girl's meal plan
+   IDEA a cheerful lunchbox card: a week of finger-food plates, one tap to the recipe
+   PICTURE little Heo the piglet with a bow beside the title, then this week's dish photos as a tray
+   COLOUR blush ground, strawberry pink leads, mint supports, peach accents, red only for warnings
    TYPE Baloo 2 display + Be Vietnam Pro text
    LAYOUT title + week chips, photo tray band, then schedule beside weekly grid on laptop; stacked on phone */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16120e);--ink:light-dark(#2a1f16,#f4ece4);--mute:light-dark(#6d5d50,#b9aa9c);--line:light-dark(#efe3d6,#3a2f26);--card:light-dark(#fff8f1,#211a14);--or:light-dark(#e8650c,#ff9a4d);--orsoft:light-dark(#ffe9d6,#3b2412);--gr:light-dark(#2e7d4f,#7fd1a0);--grsoft:light-dark(#e3f3e8,#16301f);--red:light-dark(#c62f2f,#ff8a80);--redsoft:light-dark(#fde8e6,#3a1816)}
+:root{color-scheme:light dark;--bg:light-dark(#fffafb,#1a1216);--ink:light-dark(#3a1f2b,#fbecf2);--mute:light-dark(#7d5a6a,#c9a9b8);--line:light-dark(#f6dbe4,#43283a);--card:light-dark(#fff3f6,#24171d);--or:light-dark(#d6457a,#ff8fb5);--orsoft:light-dark(#ffe6ee,#3a1a26);--peach:light-dark(#ffd9c2,#4a2a1e);--gr:light-dark(#1f8a6e,#7fe0c4);--grsoft:light-dark(#ddf5ec,#12302a);--red:light-dark(#c62f2f,#ff8a80);--redsoft:light-dark(#fde8e6,#3a1816)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
@@ -25,7 +25,7 @@ h3{font-size:21px;font-weight:700}
 a{color:var(--or)}
 .band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-.top{background:var(--orsoft);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,4vw,44px))}
+.top{position:relative;background:radial-gradient(circle,color-mix(in srgb,var(--or) 14%,transparent) 2.5px,transparent 3px) 0 0/26px 26px,radial-gradient(circle,color-mix(in srgb,var(--gr) 16%,transparent) 2.5px,transparent 3px) 13px 13px/26px 26px,var(--orsoft);padding-bottom:calc(clamp(24px,4vw,48px) + 14px)!important;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,4vw,44px))}
 .sub{color:var(--mute);margin:8px 0 18px;font-size:17px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .chip{font:600 15px "Be Vietnam Pro",sans-serif;border:2px solid var(--or);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
@@ -81,6 +81,21 @@ a{color:var(--or)}
 footer{color:var(--mute);font-size:14px}
 @media(max-width:720px){.tray{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.days{grid-template-columns:1fr}.recipes{grid-template-columns:1fr}}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:16px;background:radial-gradient(circle at 12px 16px,var(--bg) 11px,transparent 12px) repeat-x;background-size:24px 16px}
+.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.hero svg{flex:none;width:clamp(84px,14vw,132px);height:auto}
+@media(prefers-reduced-motion:no-preference){.hero svg{animation:bob 3s ease-in-out infinite}.tray a{transition:transform .2s}.tray a:hover{transform:translateY(-3px) rotate(-1deg)}.chip{transition:transform .15s}.chip:hover{transform:translateY(-2px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
+.tray a{border-radius:20px;border:3px solid var(--bg);box-shadow:0 2px 0 var(--line)}
+.day{border-radius:22px}
+.day h3{justify-content:flex-start;align-items:center}.day h3 em{margin-left:auto}
+.day h3::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--or);margin-right:8px;vertical-align:middle}
+.day:nth-child(3n+2) h3::before{background:var(--gr)}
+.day:nth-child(3n) h3::before{background:#f4a261}
+.rc{border-radius:24px}
+.fact{border:2px dashed var(--line)}
+.fact:nth-child(2) b{color:var(--gr)}.fact:nth-child(4) b{color:var(--gr)}
+.sched li.eat .t::after{content:" ●";font-size:10px;vertical-align:middle;color:var(--or)}
 </style>
 <style>html{-webkit-text-size-adjust:100%}img{max-width:100%}</style>
 </head>
@@ -88,8 +103,21 @@ footer{color:var(--mute);font-size:14px}
 
 
 <header class="band top"><div class="wrap">
-  <h1>Thực đơn BLW của Heo</h1>
-  <p class="sub">Bé 11 tháng · ăn dặm tự chỉ huy · không muối, đường, nước mắm, hạt nêm. Mỗi tuần một bộ món mới, xoay vòng 4 tuần.</p>
+  <div class="hero"><h1>Thực đơn BLW của bé Heo</h1><svg viewBox="0 0 120 120" role="img" aria-label="Heo con đeo nơ cầm thìa">
+    <circle cx="60" cy="66" r="42" fill="#ffb3c8"/>
+    <path d="M26 40 L22 16 L44 30 Z" fill="#ff9bb8"/><path d="M94 40 L98 16 L76 30 Z" fill="#ff9bb8"/>
+    <path d="M70 24 q-14 -16 -22 -4 q-2 10 12 8 q-14 6 -6 14 q10 4 16 -10 q6 14 16 10 q8 -8 -6 -14 q14 2 12 -8 q-8 -12 -22 4z" fill="#d6457a"/>
+    <circle cx="70" cy="26" r="5" fill="#b8336a"/>
+    <circle cx="44" cy="60" r="5" fill="#3a1f2b"/><circle cx="76" cy="60" r="5" fill="#3a1f2b"/>
+    <circle cx="46" cy="58" r="1.6" fill="#fff"/><circle cx="78" cy="58" r="1.6" fill="#fff"/>
+    <circle cx="34" cy="76" r="7" fill="#ff8fb0" opacity=".7"/><circle cx="86" cy="76" r="7" fill="#ff8fb0" opacity=".7"/>
+    <ellipse cx="60" cy="80" rx="16" ry="11" fill="#ff8fb0"/>
+    <ellipse cx="54" cy="80" rx="3" ry="4" fill="#b8336a"/><ellipse cx="66" cy="80" rx="3" ry="4" fill="#b8336a"/>
+    <path d="M52 94 q8 6 16 0" stroke="#3a1f2b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <rect x="98" y="62" width="6" height="40" rx="3" fill="#1f8a6e" transform="rotate(18 101 82)"/>
+    <ellipse cx="96" cy="58" rx="9" ry="12" fill="#7fe0c4" transform="rotate(18 96 58)"/>
+  </svg></div>
+  <p class="sub">Bé gái 11 tháng · ăn dặm tự chỉ huy · không muối, đường, nước mắm, hạt nêm. Mỗi tuần một bộ món mới, xoay vòng 4 tuần.</p>
   <div class="chips" id="chips" role="group" aria-label="Chọn tuần"></div>
   <div class="tray" id="tray"></div>
   <div class="facts">
