@@ -207,6 +207,7 @@ footer{color:var(--mute);font-size:14px}
     <li><a href="https://www.nhs.uk/best-start-in-life/baby/recipes-and-meal-ideas/sweet-potato-fingers/">NHS Start for Life: Sweet potato fingers</a></li>
     <li><a href="https://healthychildren.org/English/healthy-living/nutrition/Pages/Recommended-Drinks-for-Young-Children-Ages-0-5.aspx">AAP HealthyChildren: Đồ uống cho trẻ 0–5 tuổi</a> và <a href="https://healthychildren.org/English/healthy-living/nutrition/Pages/when-to-introduce-egg-peanut-butter-and-other-common-food-allergens-to-your-baby-food-allergy-prevention-tips.aspx">giới thiệu thực phẩm dễ dị ứng</a></li>
     <li><a href="https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/">AASM: Thời lượng ngủ khuyến nghị cho trẻ</a></li>
+    <li>Nhạc nền: 5 giai điệu vui thuộc phạm vi công cộng (dân gian "Frère Jacques" / "Kìa con bướm vàng", "Old MacDonald Had a Farm", "Twinkle Twinkle Little Star", Khúc hoan ca của Beethoven, "Jingle Bells" của James Lord Pierpont 1857), được trang tự tạo bằng Web Audio, không dùng bản thu nào.</li>
     <li>Ảnh món ăn: Điện Máy Xanh (mục Vào bếp), link bài gốc ghi dưới từng ảnh.</li>
   </ul>
   <p>Trang này là gợi ý dinh dưỡng chung, không thay cho tư vấn của bác sĩ nhi khoa.</p>
@@ -249,6 +250,56 @@ render();
 document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b)return;wk=+b.dataset.w;history.replaceState(null,'','#tuan-'+(wk+1));render()});
 window.addEventListener('hashchange',()=>{const h=location.hash.match(/^#tuan-([1-4])$/);if(h){wk=+h[1]-1;render()}});
 }).catch(()=>{document.getElementById("days").textContent="Không tải được thực đơn (menu.json)."});
+}
+</script>
+
+<style>
+.mp{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:8px;background:var(--bg);border:2px solid var(--or);border-radius:999px;padding:5px 12px 5px 5px;box-shadow:0 6px 18px color-mix(in srgb,var(--or) 22%,transparent);max-width:calc(100vw - 24px)}
+.mp button{width:44px;height:44px;border-radius:50%;border:0;background:var(--or);color:#fff;cursor:pointer;display:grid;place-items:center;flex:none}
+.mp button:focus-visible,.mp select:focus-visible{outline:3px solid var(--gr);outline-offset:2px}
+.mp select{font:600 15px "Be Vietnam Pro",sans-serif;color:var(--ink);background:transparent;border:0;max-width:200px;min-height:44px;cursor:pointer}
+.mp input{width:70px;accent-color:var(--or)}
+.mp.on button{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--or) 20%,transparent)}}
+@media(prefers-reduced-motion:reduce){.mp.on button{animation:none}}
+@media(max-width:420px){.mp input{display:none}.mp select{max-width:150px}}
+footer{padding-bottom:96px!important}
+</style>
+<div class="mp" id="mp" role="region" aria-label="Nhạc nền">
+  <button id="mp-btn" type="button" aria-label="Phát nhạc nền"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path id="mp-ico" d="M5 3 L17 10 L5 17 Z" fill="currentColor"/></svg></button>
+  <select id="mp-sel" aria-label="Chọn bài nhạc"></select>
+  <input id="mp-vol" type="range" min="0" max="1" step="0.05" value="0.5" aria-label="Âm lượng">
+</div>
+<script>
+{
+// Các giai điệu vui, nhịp nhanh để bé hứng khởi khi ăn.
+// Nhạc được tạo trực tiếp bằng Web Audio API từ các giai điệu dân gian/cổ điển đã thuộc phạm vi công cộng.
+// Không dùng file ghi âm nào, nên không có bản quyền bản thu.
+// Ký hiệu: tên nốt + quãng tám, số = phách. "R" = lặng.
+const T=[
+ {n:'Kìa con bướm vàng',bpm:132,m:'C4 1 D4 1 E4 1 C4 1 C4 1 D4 1 E4 1 C4 1 E4 1 F4 1 G4 2 E4 1 F4 1 G4 2 G4 .5 A4 .5 G4 .5 F4 .5 E4 1 C4 1 G4 .5 A4 .5 G4 .5 F4 .5 E4 1 C4 1 C4 1 G3 1 C4 2 C4 1 G3 1 C4 2'},
+ {n:'Old MacDonald (nông trại vui)',bpm:140,m:'G4 1 G4 1 G4 1 D4 1 E4 1 E4 1 D4 2 B4 1 B4 1 A4 1 A4 1 G4 3 D4 1 G4 1 G4 1 G4 1 D4 1 E4 1 E4 1 D4 2 B4 1 B4 1 A4 1 A4 1 G4 3 D4 .5 D4 .5 G4 1 G4 1 G4 1 D4 .5 D4 .5 G4 1 G4 1 G4 2 G4 .5 G4 .5 G4 1 G4 .5 G4 .5 G4 1 G4 .5 G4 .5 G4 .5 G4 .5 G4 1 G4 1 G4 1 G4 1 G4 1 D4 1 E4 1 E4 1 D4 2 B4 1 B4 1 A4 1 A4 1 G4 4'},
+ {n:'Twinkle Twinkle Little Star',bpm:120,m:'C4 1 C4 1 G4 1 G4 1 A4 1 A4 1 G4 2 F4 1 F4 1 E4 1 E4 1 D4 1 D4 1 C4 2 G4 1 G4 1 F4 1 F4 1 E4 1 E4 1 D4 2 G4 1 G4 1 F4 1 F4 1 E4 1 E4 1 D4 2 C4 1 C4 1 G4 1 G4 1 A4 1 A4 1 G4 2 F4 1 F4 1 E4 1 E4 1 D4 1 D4 1 C4 2'},
+ {n:'Beethoven – Khúc hoan ca',bpm:132,m:'E4 1 E4 1 F4 1 G4 1 G4 1 F4 1 E4 1 D4 1 C4 1 C4 1 D4 1 E4 1 E4 1.5 D4 .5 D4 2 E4 1 E4 1 F4 1 G4 1 G4 1 F4 1 E4 1 D4 1 C4 1 C4 1 D4 1 E4 1 D4 1.5 C4 .5 C4 2'},
+ {n:'Jingle Bells (chuông ngân)',bpm:150,m:'E4 1 E4 1 E4 2 E4 1 E4 1 E4 2 E4 1 G4 1 C4 1.5 D4 .5 E4 4 F4 1 F4 1 F4 1.5 F4 .5 F4 1 E4 1 E4 1 E4 .5 E4 .5 E4 1 D4 1 D4 1 E4 1 D4 2 G4 2 E4 1 E4 1 E4 2 E4 1 E4 1 E4 2 E4 1 G4 1 C4 1.5 D4 .5 E4 4 F4 1 F4 1 F4 1.5 F4 .5 F4 1 E4 1 E4 1 E4 .5 E4 .5 G4 1 G4 1 F4 1 D4 1 C4 4'}
+];
+const SEMI={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
+const hz=s=>{const m=s.match(/^([A-G])(#?)(\d)$/);const k=SEMI[m[1]]+(m[2]?1:0)+(+m[3]+1)*12;return 440*2**((k-69)/12)};
+const parse=t=>{const a=t.m.split(/\s+/),o=[];for(let i=0;i<a.length;i+=2)o.push([a[i],+a[i+1]]);return o};
+const btn=document.getElementById('mp-btn'),ico=document.getElementById('mp-ico'),sel=document.getElementById('mp-sel'),vol=document.getElementById('mp-vol'),box=document.getElementById('mp');
+sel.innerHTML=T.map((t,i)=>`<option value="${i}">${t.n}</option>`).join('');
+let saved={};try{saved=JSON.parse(localStorage.getItem('heo-nhac')||'{}')}catch(e){}
+if(saved.t!=null&&T[saved.t])sel.value=saved.t;if(saved.v!=null)vol.value=saved.v;
+const save=()=>{try{localStorage.setItem('heo-nhac',JSON.stringify({t:+sel.value,v:+vol.value}))}catch(e){}};
+let ctx,master,timer,playing=false,notes,idx,nextT;
+function note(f,t,d){const o=ctx.createOscillator(),o2=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o2.type='triangle';o.frequency.value=f;o2.frequency.value=f*2;const g2=ctx.createGain();g2.gain.value=.12;o2.connect(g2).connect(g);o.connect(g);g.connect(master);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.32,t+.015);g.gain.exponentialRampToValueAtTime(.001,t+Math.max(.35,d*1.05));o.start(t);o2.start(t);o.stop(t+d*1.2+.1);o2.stop(t+d*1.2+.1)}
+function tick(){const tr=T[+sel.value],beat=60/tr.bpm;while(nextT<ctx.currentTime+.4){const [p,b]=notes[idx];const d=b*beat;if(p!=='R'){note(hz(p),nextT,d);if(idx%2===0)note(hz(p)/(idx%4===0?4:2),nextT,Math.min(d,beat))}nextT+=d;idx=(idx+1)%notes.length;if(idx===0)nextT+=beat}}
+function start(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.connect(ctx.destination)}master.gain.value=+vol.value*.6;ctx.resume();notes=parse(T[+sel.value]);idx=0;nextT=ctx.currentTime+.1;clearInterval(timer);timer=setInterval(tick,100);tick();playing=true;box.classList.add('on');ico.setAttribute('d','M5 3 H8 V17 H5 Z M12 3 H15 V17 H12 Z');btn.setAttribute('aria-label','Tạm dừng nhạc nền')}
+function stop(){clearInterval(timer);if(ctx)ctx.suspend();playing=false;box.classList.remove('on');ico.setAttribute('d','M5 3 L17 10 L5 17 Z');btn.setAttribute('aria-label','Phát nhạc nền')}
+btn.addEventListener('click',()=>{try{playing?stop():start()}catch(e){btn.disabled=true}});
+sel.addEventListener('change',()=>{save();if(playing){stop();start()}});
+vol.addEventListener('input',()=>{save();if(master)master.gain.value=+vol.value*.6});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop()});
 }
 </script>
 
