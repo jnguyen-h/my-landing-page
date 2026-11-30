@@ -351,7 +351,7 @@
     "4 thìa canh yến mạch cán (~30 g)",
     "1 quả trứng",
     "30 g cà rốt và bí ngòi bào",
-    "2 thìa canh nước hoặc sữa mẹ/sữa công thức"
+    "2 thìa canh nước hoặc sữa công thức đã pha"
    ],
    "st": [
     "Trộn tất cả, để 10 phút cho yến mạch nở.",
@@ -667,13 +667,13 @@
  "schedule": [
   [
    "6:30",
-   "Thức dậy, bú",
-   "Sữa mẹ hoặc 150–180 ml sữa công thức"
+   "Thức dậy, uống sữa công thức",
+   "Khoảng 130–150 ml"
   ],
   [
    "7:30",
    "Bữa sáng",
-   "Món bé tự cầm + vài ngụm nước",
+   "Món bé tự cầm + vài ngụm nước bằng cốc",
    1
   ],
   [
@@ -683,8 +683,9 @@
   ],
   [
    "10:30",
-   "Bú",
-   ""
+   "Bữa phụ",
+   "Trái cây cắt thanh, xen sữa chua không đường",
+   1
   ],
   [
    "11:30",
@@ -699,14 +700,8 @@
   ],
   [
    "15:00",
-   "Bữa phụ",
-   "Trái cây cắt thanh, xen sữa chua không đường",
-   1
-  ],
-  [
-   "16:00",
-   "Bú",
-   ""
+   "Uống sữa công thức",
+   "Khoảng 130–150 ml"
   ],
   [
    "17:30",
@@ -721,8 +716,8 @@
   ],
   [
    "19:30",
-   "Bú rồi ngủ đêm",
-   "Cả ngày bé cần 12–16 giờ ngủ (AASM)"
+   "Sữa công thức rồi ngủ đêm",
+   "Khoảng 130–150 ml. Cả ngày bé cần 12–16 giờ ngủ (AASM)"
   ]
  ],
  "start": "2026-11-30",

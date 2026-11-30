@@ -94,7 +94,7 @@ footer{color:var(--mute);font-size:14px}
   <div class="tray" id="tray"></div>
   <div class="facts">
     <div class="fact"><b>3 bữa chính + 1–2 bữa phụ</b>Theo WHO cho bé 9–11 tháng.</div>
-    <div class="fact"><b>Bú 3–4 lần/ngày</b>Sữa mẹ hoặc sữa công thức vẫn là nguồn chính.</div>
+    <div class="fact"><b>Sữa công thức 3 cữ/ngày</b>Khoảng 400 ml/ngày theo NHS. Pha đúng hướng dẫn trên hộp.</div>
     <div class="fact"><b>Không thêm gia vị</b>Chỉ 1 thìa cà phê dầu ăn mỗi bữa.</div>
     <div class="fact"><b>Bé tự cầm, người lớn ngồi cạnh</b>Luôn ngồi thẳng trên ghế ăn.</div>
   </div>
@@ -145,6 +145,13 @@ footer{color:var(--mute);font-size:14px}
       <li>Hóc là im lặng, không ho được, tím tái: cần sơ cứu ngay. Cha mẹ nên học sơ cứu hóc dị vật cho trẻ dưới 1 tuổi.</li>
       <li>Không cho ăn khi bé nằm, ngồi xe hay đang chạy chơi.</li>
     </ul></div>
+    <div class="box"><h3>Sữa công thức</h3><ul>
+      <li>Khoảng 400 ml/ngày chia 3 cữ (NHS). Bé ăn tốt có thể uống ít hơn, không cần ép hết bình.</li>
+      <li>Pha đúng tỉ lệ ghi trên hộp, không pha đặc hay loãng hơn. Dùng nước đun sôi để nguội theo hướng dẫn của hãng.</li>
+      <li>Phần bé uống thừa sau cữ thì bỏ, không để dành cữ sau.</li>
+      <li>Tập cho bé uống sữa và nước bằng cốc tập uống, chuẩn bị bỏ bình quanh 12–18 tháng.</li>
+      <li>Từ 12 tháng có thể chuyển sang sữa bò tươi nguyên kem làm đồ uống (NHS, WHO). Hỏi bác sĩ nhi trước khi đổi.</li>
+    </ul></div>
     <div class="box"><h3>Dị ứng</h3><ul>
       <li>Heo đã ăn được cá, trứng, tôm, đậu hũ, sữa chua, bột mì nên thực đơn giữ các món này.</li>
       <li>Thực đơn không có đậu phộng, các loại hạt, mè, cua, nghêu sò, mực.</li>
@@ -156,6 +163,7 @@ footer{color:var(--mute);font-size:14px}
 
 <section class="band" style="background:var(--orsoft)"><div class="wrap">
   <h2>Những điều mình đã giả định</h2>
+  <p class="as">Heo uống sữa công thức hoàn toàn, 3 cữ: sáng dậy, sau giấc trưa và trước khi ngủ. Cữ giữa sáng được thay bằng bữa phụ.</p>
   <p class="as">Heo dậy khoảng 6:30, ngủ 2 giấc ngày và ngủ đêm khoảng 20:00. Nếu giờ khác, dời cả lịch theo.</p>
   <p class="as">Lượng mỗi bữa (khoảng 150–200 g thức ăn, 25–40 g đạm) là mức tham khảo. Với BLW, bé tự quyết ăn bao nhiêu, cha mẹ quyết cho ăn món gì và lúc nào.</p>
   <p class="as">Tuần 1 bắt đầu thứ Hai 30/11/2026. Trang tự chọn tuần hiện tại theo ngày, hết tuần 4 thì quay lại tuần 1.</p>
@@ -167,6 +175,7 @@ footer{color:var(--mute);font-size:14px}
   <ul class="src">
     <li><a href="https://www.who.int/publications/i/item/9789240081864">WHO (2023), Guideline for complementary feeding of infants and young children 6–23 months</a> và <a href="https://ennonline.net/fex/72/who-guideline-for-complementary-feeding-of-infants-and-young-children">bản tóm tắt của ENN</a></li>
     <li><a href="https://www.vinmec.com/vie/bai-viet/tre-an-bo-sung-theo-tung-do-tuoi-tu-9-12-thang-vi">Vinmec: Trẻ ăn bổ sung từ 9–12 tháng</a></li>
+    <li><a href="https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/10-to-12-months/">NHS: Cho bé 10–12 tháng ăn gì</a></li>
     <li><a href="https://www.nhs.uk/best-start-in-life/baby/recipes-and-meal-ideas/sweet-potato-fingers/">NHS Start for Life: Sweet potato fingers</a></li>
     <li><a href="https://healthychildren.org/English/healthy-living/nutrition/Pages/Recommended-Drinks-for-Young-Children-Ages-0-5.aspx">AAP HealthyChildren: Đồ uống cho trẻ 0–5 tuổi</a> và <a href="https://healthychildren.org/English/healthy-living/nutrition/Pages/when-to-introduce-egg-peanut-butter-and-other-common-food-allergens-to-your-baby-food-allergy-prevention-tips.aspx">giới thiệu thực phẩm dễ dị ứng</a></li>
     <li><a href="https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/">AASM: Thời lượng ngủ khuyến nghị cho trẻ</a></li>
@@ -203,9 +212,9 @@ function render(){
  document.getElementById('wk-title').textContent='Thực đơn tuần '+(wk+1);
  document.getElementById('wk-dates').textContent='Từ '+fmt(s0)+' đến '+fmt(s1)+'. Bấm vào món để xem công thức. Trái cây tuần này: '+F.join(', ')+'.';
  document.getElementById('rc-title').textContent='Công thức tuần '+(wk+1);
- const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>phụ</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}"><img src="${pic(r.img)}" alt=""><div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
+ const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>10:30</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}"><img src="${pic(r.img)}" alt=""><div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
  document.getElementById('days').innerHTML=PAT.map((p,d)=>{const mk=x=>x==='s'?W.s:W.m[x];const fr=F[d%2].charAt(0).toUpperCase()+F[d%2].slice(1);const snack=d%2?`${fr} + sữa chua không đường`:fr;
-  return `<div class="day ${wk===curW&&d===curD?'today':''}"><h3>${DAYN[d]}<em>${wk===curW&&d===curD?'hôm nay':''}</em></h3>${row('Sáng',W.b[d%2])}${row('Trưa',mk(p[0]))}${row('Chiều',null,snack)}${row('Tối',mk(p[1]))}</div>`}).join('');
+  return `<div class="day ${wk===curW&&d===curD?'today':''}"><h3>${DAYN[d]}<em>${wk===curW&&d===curD?'hôm nay':''}</em></h3>${row('Sáng',W.b[d%2])}${row('Trưa',mk(p[0]))}${row('Bữa phụ',null,snack)}${row('Tối',mk(p[1]))}</div>`}).join('');
  document.getElementById('recipes').innerHTML=all.map(k=>card('r-'+k,R[k])).join('');
 }
 render();
