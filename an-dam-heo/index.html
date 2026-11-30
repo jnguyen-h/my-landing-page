@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Thực đơn BLW của Heo</title>
+<meta name="description" content="Thời gian biểu, thực đơn ăn dặm tự chỉ huy 4 tuần và công thức không gia vị cho bé 11 tháng.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, tender: a parent's kitchen plan
+   IDEA the fridge meal card: a week of finger-food plates, one tap to the recipe
+   PICTURE this week's real dish photos as a tray mosaic under the title
+   COLOUR white ground, pumpkin orange leads, leaf green supports, tomato red for warnings
+   TYPE Baloo 2 display + Be Vietnam Pro text
+   LAYOUT title + week chips, photo tray band, then schedule beside weekly grid on laptop; stacked on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16120e);--ink:light-dark(#2a1f16,#f4ece4);--mute:light-dark(#6d5d50,#b9aa9c);--line:light-dark(#efe3d6,#3a2f26);--card:light-dark(#fff8f1,#211a14);--or:light-dark(#e8650c,#ff9a4d);--orsoft:light-dark(#ffe9d6,#3b2412);--gr:light-dark(#2e7d4f,#7fd1a0);--grsoft:light-dark(#e3f3e8,#16301f);--red:light-dark(#c62f2f,#ff8a80);--redsoft:light-dark(#fde8e6,#3a1816)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Be Vietnam Pro",sans-serif;line-height:1.08;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(34px,6vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.6vw,34px);font-weight:700;margin-bottom:6px}
+h3{font-size:21px;font-weight:700}
+a{color:var(--or)}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--orsoft);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,4vw,44px))}
+.sub{color:var(--mute);margin:8px 0 18px;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font:600 15px "Be Vietnam Pro",sans-serif;border:2px solid var(--or);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--or);color:#fff}
+.chip:focus-visible{outline:3px solid var(--gr);outline-offset:2px}
+.now{font-size:14px;color:var(--mute);margin-left:4px}
+.tray{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:22px}
+.tray a{position:relative;display:block;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--line)}
+.tray img{width:100%;height:100%;object-fit:cover;display:block}
+.tray span{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 6px;font:600 13px/1.25 "Be Vietnam Pro",sans-serif;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:10px;margin-top:18px}
+.fact{background:var(--bg);border-radius:12px;padding:10px 14px;font-size:15px}
+.fact b{display:block;font-family:"Baloo 2",sans-serif;font-size:20px;color:var(--or)}
+.two{display:grid;gap:28px}
+@media(min-width:960px){.two{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.sched{position:sticky;top:12px;align-self:start}}
+.sched ol{list-style:none;margin:12px 0 0;padding:0}
+.sched li{display:grid;grid-template-columns:max-content 1fr;gap:14px;padding:9px 0;border-bottom:1px solid var(--line)}
+.t{font:700 19px "Baloo 2",sans-serif;color:var(--or);white-space:nowrap;font-variant-numeric:tabular-nums;min-width:3.2em}
+.sched li.eat .t{color:var(--gr)}
+.sched small{display:block;color:var(--mute);font-size:14px}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:12px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.day.today{border:2px solid var(--or)}
+.day h3{font-size:19px;display:flex;justify-content:space-between;align-items:baseline}
+.day h3 em{font:500 13px "Be Vietnam Pro",sans-serif;color:var(--mute);font-style:normal}
+.meal{display:grid;grid-template-columns:52px 1fr;gap:10px;align-items:center;padding:7px 0;border-top:1px dashed var(--line);text-decoration:none;color:inherit}
+.meal:first-of-type{border-top:0}
+.meal img,.meal i{width:52px;height:40px;border-radius:8px;object-fit:cover;display:block;background:var(--grsoft)}
+.meal i{display:grid;place-items:center;font:700 13px "Baloo 2";color:var(--gr);font-style:normal}
+.meal small{display:block;font-size:13px;color:var(--mute)}
+.meal b{font-weight:600;font-size:15px;line-height:1.3}
+.soft{color:var(--mute);font-size:12px;border:1px solid var(--line);border-radius:6px;padding:0 5px;margin-left:4px;white-space:nowrap}
+.recipes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:14px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;scroll-margin-top:12px}
+.rc:target{outline:3px solid var(--or)}
+.rc figure{margin:0;position:relative}
+.rc figure img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.rc figcaption{font-size:13px;color:var(--mute);padding:6px 14px 0}
+.rc .in{padding:10px 14px 16px}
+.tag{display:inline-block;font-size:13px;font-weight:600;background:var(--grsoft);color:var(--gr);border-radius:6px;padding:1px 8px;margin:6px 6px 0 0}
+.tag.o{background:var(--orsoft);color:var(--or)}
+.rc h4{margin:12px 0 4px;font-size:15px;font-weight:600;color:var(--or)}
+.rc ul,.rc ol{margin:0;padding-left:20px}
+.rc li{margin:2px 0}
+.cut{background:var(--grsoft);border-radius:10px;padding:8px 12px;margin-top:10px;font-size:15px}
+.warn{background:var(--redsoft);border-radius:10px;padding:8px 12px;margin-top:8px;font-size:15px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.box.r{background:var(--redsoft);border-color:transparent}
+.box ul{margin:8px 0 0;padding-left:20px}
+.as{border-left:4px solid var(--or);padding:4px 0 4px 12px;margin:8px 0}
+.src li{overflow-wrap:anywhere;font-size:15px}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:720px){.tray{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.days{grid-template-columns:1fr}.recipes{grid-template-columns:1fr}}
+</style>
+<style>html{-webkit-text-size-adjust:100%}img{max-width:100%}</style>
+</head>
+<body>
+
+
+<header class="band top"><div class="wrap">
+  <h1>Thực đơn BLW của Heo</h1>
+  <p class="sub">Bé 11 tháng · ăn dặm tự chỉ huy · không muối, đường, nước mắm, hạt nêm. Mỗi tuần một bộ món mới, xoay vòng 4 tuần.</p>
+  <div class="chips" id="chips" role="group" aria-label="Chọn tuần"></div>
+  <div class="tray" id="tray"></div>
+  <div class="facts">
+    <div class="fact"><b>3 bữa chính + 1–2 bữa phụ</b>Theo WHO cho bé 9–11 tháng.</div>
+    <div class="fact"><b>Bú 3–4 lần/ngày</b>Sữa mẹ hoặc sữa công thức vẫn là nguồn chính.</div>
+    <div class="fact"><b>Không thêm gia vị</b>Chỉ 1 thìa cà phê dầu ăn mỗi bữa.</div>
+    <div class="fact"><b>Bé tự cầm, người lớn ngồi cạnh</b>Luôn ngồi thẳng trên ghế ăn.</div>
+  </div>
+</div></header>
+
+<section class="band"><div class="wrap two">
+  <div class="sched">
+    <h2>Một ngày của Heo</h2>
+    <p class="sub" style="margin:0">Mốc giờ tham khảo, xê dịch theo nhịp ngủ thật của bé.</p>
+    <ol id="sched"></ol>
+  </div>
+  <div>
+    <h2 id="wk-title">Thực đơn tuần</h2>
+    <p class="sub" style="margin:0" id="wk-dates"></p>
+    <div class="days" id="days"></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--card)"><div class="wrap">
+  <h2 id="rc-title">Công thức</h2>
+  <p class="sub" style="margin:0">Lượng cho 1 bữa của Heo. Ảnh lấy từ bài viết gốc có thể có gia vị hoặc topping của người lớn, khi nấu cho Heo làm theo công thức dưới đây.</p>
+  <div class="recipes" id="recipes"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Món phụ dùng chung cả 4 tuần</h2>
+  <div class="recipes" id="sides"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>An toàn khi bé tự ăn</h2>
+  <div class="grid3">
+    <div class="box r"><h3>Không dùng trước 1 tuổi</h3><ul>
+      <li>Mật ong, kể cả nấu chín (nguy cơ ngộ độc botulinum).</li>
+      <li>Muối, nước mắm, hạt nêm, nước tương, đường, siro.</li>
+      <li>Sữa bò tươi làm đồ uống chính (nấu ăn lượng nhỏ thì được).</li>
+      <li>Nước ép, nước ngọt. WHO khuyên tránh đồ uống có đường.</li>
+    </ul></div>
+    <div class="box"><h3>Cắt để không hóc</h3><ul>
+      <li>Thanh dài cỡ ngón tay người lớn (~5 cm) để bé nắm, phần thò ra khỏi nắm tay là phần bé ăn.</li>
+      <li>Rau củ hấp đến khi bóp nát được giữa ngón cái và ngón trỏ.</li>
+      <li>Thức ăn tròn nhỏ (nho, cà chua bi, việt quất) cắt làm tư theo chiều dọc.</li>
+      <li>Không cho hạt nguyên hạt, bỏng ngô, thạch nguyên miếng.</li>
+      <li>Ngô, đậu Hà Lan nguyên hạt: dập dẹt.</li>
+    </ul></div>
+    <div class="box"><h3>Ọe khác hóc</h3><ul>
+      <li>Ọe (ho, đỏ mặt, đẩy thức ăn ra) là phản xạ bình thường khi tập nhai, để bé tự xử lý.</li>
+      <li>Hóc là im lặng, không ho được, tím tái: cần sơ cứu ngay. Cha mẹ nên học sơ cứu hóc dị vật cho trẻ dưới 1 tuổi.</li>
+      <li>Không cho ăn khi bé nằm, ngồi xe hay đang chạy chơi.</li>
+    </ul></div>
+    <div class="box"><h3>Dị ứng</h3><ul>
+      <li>Heo đã ăn được cá, trứng, tôm, đậu hũ, sữa chua, bột mì nên thực đơn giữ các món này.</li>
+      <li>Thực đơn không có đậu phộng, các loại hạt, mè, cua, nghêu sò, mực.</li>
+      <li>Khi muốn thử món mới thuộc nhóm này: mỗi lần một món, buổi sáng, theo dõi 2–3 ngày. AAP lưu ý trì hoãn không giúp phòng dị ứng, nên hỏi bác sĩ nhi nếu nhà có tiền sử dị ứng.</li>
+      <li>Nổi mẩn lan rộng, nôn nhiều, sưng môi, khó thở sau ăn: đưa bé đi cấp cứu.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--orsoft)"><div class="wrap">
+  <h2>Những điều mình đã giả định</h2>
+  <p class="as">Heo dậy khoảng 6:30, ngủ 2 giấc ngày và ngủ đêm khoảng 20:00. Nếu giờ khác, dời cả lịch theo.</p>
+  <p class="as">Lượng mỗi bữa (khoảng 150–200 g thức ăn, 25–40 g đạm) là mức tham khảo. Với BLW, bé tự quyết ăn bao nhiêu, cha mẹ quyết cho ăn món gì và lúc nào.</p>
+  <p class="as">Tuần 1 bắt đầu thứ Hai 30/11/2026. Trang tự chọn tuần hiện tại theo ngày, hết tuần 4 thì quay lại tuần 1.</p>
+  <p class="as">Mỗi tuần có 1 bữa mềm (súp hoặc cháo đặc) để bé tập tự xúc bằng thìa múc sẵn. Bỏ bữa này nếu nhà không muốn cho ăn cháo.</p>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <h3 style="margin-bottom:6px">Nguồn tham khảo</h3>
+  <ul class="src">
+    <li><a href="https://www.who.int/publications/i/item/9789240081864">WHO (2023), Guideline for complementary feeding of infants and young children 6–23 months</a> và <a href="https://ennonline.net/fex/72/who-guideline-for-complementary-feeding-of-infants-and-young-children">bản tóm tắt của ENN</a></li>
+    <li><a href="https://www.vinmec.com/vie/bai-viet/tre-an-bo-sung-theo-tung-do-tuoi-tu-9-12-thang-vi">Vinmec: Trẻ ăn bổ sung từ 9–12 tháng</a></li>
+    <li><a href="https://www.nhs.uk/best-start-in-life/baby/recipes-and-meal-ideas/sweet-potato-fingers/">NHS Start for Life: Sweet potato fingers</a></li>
+    <li><a href="https://healthychildren.org/English/healthy-living/nutrition/Pages/Recommended-Drinks-for-Young-Children-Ages-0-5.aspx">AAP HealthyChildren: Đồ uống cho trẻ 0–5 tuổi</a> và <a href="https://healthychildren.org/English/healthy-living/nutrition/Pages/when-to-introduce-egg-peanut-butter-and-other-common-food-allergens-to-your-baby-food-allergy-prevention-tips.aspx">giới thiệu thực phẩm dễ dị ứng</a></li>
+    <li><a href="https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/">AASM: Thời lượng ngủ khuyến nghị cho trẻ</a></li>
+    <li>Ảnh món ăn: Điện Máy Xanh (mục Vào bếp), link bài gốc ghi dưới từng ảnh.</li>
+  </ul>
+  <p>Trang này là gợi ý dinh dưỡng chung, không thay cho tư vấn của bác sĩ nhi khoa.</p>
+</div></footer>
+
+<script>
+{
+const DMX='https://www.dienmayxanh.com/vao-bep/';
+fetch("menu.json").then(r=>r.json()).then(D=>{const R=D.recipes,SIDES=D.sides,FRUIT=D.fruit,WEEKS=D.weeks,PAT=D.pattern,SCHED=D.schedule;const [sy,sm,sd]=D.start.split("-").map(Number);
+const DAYN=['Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy','Chủ nhật'];
+const START=new Date(sy,sm-1,sd);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pic=k=>k?'img/'+k+'.webp':'';
+const today=new Date();today.setHours(0,0,0,0);
+const diff=Math.floor((today-START)/864e5);
+const curW=diff>=0?Math.floor(diff/7)%4:0;
+const curD=diff>=0?diff%7:-1;
+let wk=curW;
+const m=location.hash.match(/^#tuan-([1-4])$/);if(m)wk=+m[1]-1;
+document.getElementById('sched').innerHTML=SCHED.map(s=>`<li class="${s[3]?'eat':''}"><span class="t">${s[0]}</span><div><b>${esc(s[1])}</b>${s[2]?`<small>${esc(s[2])}</small>`:''}</div></li>`).join('');
+const card=(id,r)=>`<article class="rc" id="${id}"><figure>${r.img&&pic(r.img)?`<img src="${pic(r.img)}" alt="${esc(r.n)}" loading="lazy"><figcaption>Ảnh: <a href="${DMX+r.src}" target="_blank" rel="noopener">Điện Máy Xanh</a></figcaption>`:''}</figure><div class="in"><h3>${esc(r.n)}</h3><span class="tag o">${esc(r.p)}</span>${r.soft?'<span class="tag">bữa mềm, tự xúc thìa</span>':''}<h4>Nguyên liệu</h4><ul>${r.ing.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${r.st.length?`<h4>Cách làm</h4><ol>${r.st.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}<div class="cut"><b>Cắt cho bé cầm:</b> ${esc(r.cut)}</div>${r.note?`<div class="warn">${esc(r.note)}</div>`:''}</div></article>`;
+document.getElementById('sides').innerHTML=SIDES.map((r,i)=>card('phu-'+i,r)).join('');
+const fmt=d=>d.getDate()+'/'+(d.getMonth()+1);
+function render(){
+ const W=WEEKS[wk],F=FRUIT[wk];
+ document.getElementById('chips').innerHTML=WEEKS.map((_,i)=>`<button class="chip" aria-pressed="${i===wk}" data-w="${i}">Tuần ${i+1}</button>`).join('')+`<span class="now">Tuần này: tuần ${curW+1}</span>`;
+ const all=[...W.b,...W.m,W.s];
+ document.getElementById('tray').innerHTML=all.slice(0,6).map(k=>`<a href="#r-${k}"><img src="${pic(R[k].img)}" alt=""><span>${esc(R[k].n)}</span></a>`).join('');
+ const cyc=Math.max(0,Math.floor(diff/28));
+ const s0=new Date(START);s0.setDate(s0.getDate()+cyc*28+wk*7);const s1=new Date(s0);s1.setDate(s1.getDate()+6);
+ document.getElementById('wk-title').textContent='Thực đơn tuần '+(wk+1);
+ document.getElementById('wk-dates').textContent='Từ '+fmt(s0)+' đến '+fmt(s1)+'. Bấm vào món để xem công thức. Trái cây tuần này: '+F.join(', ')+'.';
+ document.getElementById('rc-title').textContent='Công thức tuần '+(wk+1);
+ const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>phụ</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}"><img src="${pic(r.img)}" alt=""><div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
+ document.getElementById('days').innerHTML=PAT.map((p,d)=>{const mk=x=>x==='s'?W.s:W.m[x];const fr=F[d%2].charAt(0).toUpperCase()+F[d%2].slice(1);const snack=d%2?`${fr} + sữa chua không đường`:fr;
+  return `<div class="day ${wk===curW&&d===curD?'today':''}"><h3>${DAYN[d]}<em>${wk===curW&&d===curD?'hôm nay':''}</em></h3>${row('Sáng',W.b[d%2])}${row('Trưa',mk(p[0]))}${row('Chiều',null,snack)}${row('Tối',mk(p[1]))}</div>`}).join('');
+ document.getElementById('recipes').innerHTML=all.map(k=>card('r-'+k,R[k])).join('');
+}
+render();
+document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b)return;wk=+b.dataset.w;history.replaceState(null,'','#tuan-'+(wk+1));render()});
+window.addEventListener('hashchange',()=>{const h=location.hash.match(/^#tuan-([1-4])$/);if(h){wk=+h[1]-1;render()}});
+}).catch(()=>{document.getElementById("days").textContent="Không tải được thực đơn (menu.json)."});
+}
+</script>
+
+</body>
+</html>
