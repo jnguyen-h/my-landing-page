@@ -351,7 +351,7 @@
     "4 thìa canh yến mạch cán (~30 g)",
     "1 quả trứng",
     "30 g cà rốt và bí ngòi bào",
-    "2 thìa canh nước hoặc sữa mẹ/sữa công thức"
+    "2 thìa canh nước hoặc sữa công thức đã pha"
    ],
    "st": [
     "Trộn tất cả, để 10 phút cho yến mạch nở.",
@@ -666,63 +666,58 @@
  ],
  "schedule": [
   [
-   "6:30",
-   "Thức dậy, bú",
-   "Sữa mẹ hoặc 150–180 ml sữa công thức"
+   "7:45",
+   "Thức dậy, uống sữa công thức",
+   "Khoảng 130–150 ml. Heo dậy trong khoảng 7:30–8:00"
   ],
   [
-   "7:30",
+   "8:30",
    "Bữa sáng",
-   "Món bé tự cầm + vài ngụm nước",
+   "Món bé tự cầm + vài ngụm nước bằng cốc",
    1
   ],
   [
-   "9:00",
-   "Ngủ sáng",
-   "Khoảng 1–1,5 giờ"
-  ],
-  [
-   "10:30",
-   "Bú",
-   ""
-  ],
-  [
-   "11:30",
-   "Bữa trưa",
-   "Đạm + tinh bột + rau củ hấp que",
-   1
-  ],
-  [
-   "13:00",
-   "Ngủ trưa",
-   "Khoảng 1,5–2 giờ"
-  ],
-  [
-   "15:00",
+   "10:00",
    "Bữa phụ",
    "Trái cây cắt thanh, xen sữa chua không đường",
    1
   ],
   [
-   "16:00",
-   "Bú",
-   ""
+   "10:45",
+   "Ngủ sáng",
+   "Khoảng 1–1,5 giờ"
   ],
   [
-   "17:30",
+   "12:15",
+   "Bữa trưa",
+   "Đạm + tinh bột + rau củ hấp que",
+   1
+  ],
+  [
+   "15:00",
+   "Ngủ chiều",
+   "Khoảng 1–1,5 giờ"
+  ],
+  [
+   "16:15",
+   "Uống sữa công thức",
+   "Khoảng 130–150 ml"
+  ],
+  [
+   "18:00",
    "Bữa tối",
    "Ngồi cùng bàn với cả nhà",
    1
   ],
   [
-   "19:00",
+   "19:30",
    "Tắm, đọc sách",
    ""
   ],
   [
-   "19:30",
-   "Bú rồi ngủ đêm",
-   "Cả ngày bé cần 12–16 giờ ngủ (AASM)"
+   "20:15",
+   "Sữa công thức rồi ngủ đêm",
+   "Khoảng 130–150 ml, ngủ khoảng 20:30. Cả ngày bé cần 12–16 giờ ngủ (AASM)"
   ]
  ],
  "start": "2026-11-30",

@@ -8,13 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday, tender: a parent's kitchen plan
-   IDEA the fridge meal card: a week of finger-food plates, one tap to the recipe
-   PICTURE this week's real dish photos as a tray mosaic under the title
-   COLOUR white ground, pumpkin orange leads, leaf green supports, tomato red for warnings
+/* VOICE everyday, tender and playful: a baby girl's meal plan
+   IDEA a cheerful lunchbox card: a week of finger-food plates, one tap to the recipe
+   PICTURE little Heo the piglet with a bow beside the title, then this week's dish photos as a tray
+   COLOUR blush ground, strawberry pink leads, mint supports, peach accents, red only for warnings
    TYPE Baloo 2 display + Be Vietnam Pro text
    LAYOUT title + week chips, photo tray band, then schedule beside weekly grid on laptop; stacked on phone */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16120e);--ink:light-dark(#2a1f16,#f4ece4);--mute:light-dark(#6d5d50,#b9aa9c);--line:light-dark(#efe3d6,#3a2f26);--card:light-dark(#fff8f1,#211a14);--or:light-dark(#e8650c,#ff9a4d);--orsoft:light-dark(#ffe9d6,#3b2412);--gr:light-dark(#2e7d4f,#7fd1a0);--grsoft:light-dark(#e3f3e8,#16301f);--red:light-dark(#c62f2f,#ff8a80);--redsoft:light-dark(#fde8e6,#3a1816)}
+:root{color-scheme:light dark;--bg:light-dark(#fffafb,#1a1216);--ink:light-dark(#3a1f2b,#fbecf2);--mute:light-dark(#7d5a6a,#c9a9b8);--line:light-dark(#f6dbe4,#43283a);--card:light-dark(#fff3f6,#24171d);--or:light-dark(#d6457a,#ff8fb5);--orsoft:light-dark(#ffe6ee,#3a1a26);--peach:light-dark(#ffd9c2,#4a2a1e);--gr:light-dark(#1f8a6e,#7fe0c4);--grsoft:light-dark(#ddf5ec,#12302a);--red:light-dark(#c62f2f,#ff8a80);--redsoft:light-dark(#fde8e6,#3a1816)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
@@ -25,7 +25,7 @@ h3{font-size:21px;font-weight:700}
 a{color:var(--or)}
 .band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-.top{background:var(--orsoft);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,4vw,44px))}
+.top{position:relative;background:radial-gradient(circle,color-mix(in srgb,var(--or) 14%,transparent) 2.5px,transparent 3px) 0 0/26px 26px,radial-gradient(circle,color-mix(in srgb,var(--gr) 16%,transparent) 2.5px,transparent 3px) 13px 13px/26px 26px,var(--orsoft);padding-bottom:calc(clamp(24px,4vw,48px) + 14px)!important;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,4vw,44px))}
 .sub{color:var(--mute);margin:8px 0 18px;font-size:17px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .chip{font:600 15px "Be Vietnam Pro",sans-serif;border:2px solid var(--or);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
@@ -81,6 +81,21 @@ a{color:var(--or)}
 footer{color:var(--mute);font-size:14px}
 @media(max-width:720px){.tray{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.days{grid-template-columns:1fr}.recipes{grid-template-columns:1fr}}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:16px;background:radial-gradient(circle at 12px 16px,var(--bg) 11px,transparent 12px) repeat-x;background-size:24px 16px}
+.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.hero svg{flex:none;width:clamp(84px,14vw,132px);height:auto}
+@media(prefers-reduced-motion:no-preference){.hero svg{animation:bob 3s ease-in-out infinite}.tray a{transition:transform .2s}.tray a:hover{transform:translateY(-3px) rotate(-1deg)}.chip{transition:transform .15s}.chip:hover{transform:translateY(-2px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
+.tray a{border-radius:20px;border:3px solid var(--bg);box-shadow:0 2px 0 var(--line)}
+.day{border-radius:22px}
+.day h3{justify-content:flex-start;align-items:center}.day h3 em{margin-left:auto}
+.day h3::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--or);margin-right:8px;vertical-align:middle}
+.day:nth-child(3n+2) h3::before{background:var(--gr)}
+.day:nth-child(3n) h3::before{background:#f4a261}
+.rc{border-radius:24px}
+.fact{border:2px dashed var(--line)}
+.fact:nth-child(2) b{color:var(--gr)}.fact:nth-child(4) b{color:var(--gr)}
+.sched li.eat .t::after{content:" ●";font-size:10px;vertical-align:middle;color:var(--or)}
 </style>
 <style>html{-webkit-text-size-adjust:100%}img{max-width:100%}</style>
 </head>
@@ -88,13 +103,26 @@ footer{color:var(--mute);font-size:14px}
 
 
 <header class="band top"><div class="wrap">
-  <h1>Thực đơn BLW của Heo</h1>
-  <p class="sub">Bé 11 tháng · ăn dặm tự chỉ huy · không muối, đường, nước mắm, hạt nêm. Mỗi tuần một bộ món mới, xoay vòng 4 tuần.</p>
+  <div class="hero"><h1>Thực đơn BLW của bé Heo</h1><svg viewBox="0 0 120 120" role="img" aria-label="Heo con đeo nơ cầm thìa">
+    <circle cx="60" cy="66" r="42" fill="#ffb3c8"/>
+    <path d="M26 40 L22 16 L44 30 Z" fill="#ff9bb8"/><path d="M94 40 L98 16 L76 30 Z" fill="#ff9bb8"/>
+    <path d="M70 24 q-14 -16 -22 -4 q-2 10 12 8 q-14 6 -6 14 q10 4 16 -10 q6 14 16 10 q8 -8 -6 -14 q14 2 12 -8 q-8 -12 -22 4z" fill="#d6457a"/>
+    <circle cx="70" cy="26" r="5" fill="#b8336a"/>
+    <circle cx="44" cy="60" r="5" fill="#3a1f2b"/><circle cx="76" cy="60" r="5" fill="#3a1f2b"/>
+    <circle cx="46" cy="58" r="1.6" fill="#fff"/><circle cx="78" cy="58" r="1.6" fill="#fff"/>
+    <circle cx="34" cy="76" r="7" fill="#ff8fb0" opacity=".7"/><circle cx="86" cy="76" r="7" fill="#ff8fb0" opacity=".7"/>
+    <ellipse cx="60" cy="80" rx="16" ry="11" fill="#ff8fb0"/>
+    <ellipse cx="54" cy="80" rx="3" ry="4" fill="#b8336a"/><ellipse cx="66" cy="80" rx="3" ry="4" fill="#b8336a"/>
+    <path d="M52 94 q8 6 16 0" stroke="#3a1f2b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <rect x="98" y="62" width="6" height="40" rx="3" fill="#1f8a6e" transform="rotate(18 101 82)"/>
+    <ellipse cx="96" cy="58" rx="9" ry="12" fill="#7fe0c4" transform="rotate(18 96 58)"/>
+  </svg></div>
+  <p class="sub">Bé gái 11 tháng · ăn dặm tự chỉ huy · không muối, đường, nước mắm, hạt nêm. Mỗi tuần một bộ món mới, xoay vòng 4 tuần.</p>
   <div class="chips" id="chips" role="group" aria-label="Chọn tuần"></div>
   <div class="tray" id="tray"></div>
   <div class="facts">
     <div class="fact"><b>3 bữa chính + 1–2 bữa phụ</b>Theo WHO cho bé 9–11 tháng.</div>
-    <div class="fact"><b>Bú 3–4 lần/ngày</b>Sữa mẹ hoặc sữa công thức vẫn là nguồn chính.</div>
+    <div class="fact"><b>Sữa công thức 3 cữ/ngày</b>Khoảng 400 ml/ngày theo NHS. Pha đúng hướng dẫn trên hộp.</div>
     <div class="fact"><b>Không thêm gia vị</b>Chỉ 1 thìa cà phê dầu ăn mỗi bữa.</div>
     <div class="fact"><b>Bé tự cầm, người lớn ngồi cạnh</b>Luôn ngồi thẳng trên ghế ăn.</div>
   </div>
@@ -145,6 +173,13 @@ footer{color:var(--mute);font-size:14px}
       <li>Hóc là im lặng, không ho được, tím tái: cần sơ cứu ngay. Cha mẹ nên học sơ cứu hóc dị vật cho trẻ dưới 1 tuổi.</li>
       <li>Không cho ăn khi bé nằm, ngồi xe hay đang chạy chơi.</li>
     </ul></div>
+    <div class="box"><h3>Sữa công thức</h3><ul>
+      <li>Khoảng 400 ml/ngày chia 3 cữ (NHS). Bé ăn tốt có thể uống ít hơn, không cần ép hết bình.</li>
+      <li>Pha đúng tỉ lệ ghi trên hộp, không pha đặc hay loãng hơn. Dùng nước đun sôi để nguội theo hướng dẫn của hãng.</li>
+      <li>Phần bé uống thừa sau cữ thì bỏ, không để dành cữ sau.</li>
+      <li>Tập cho bé uống sữa và nước bằng cốc tập uống, chuẩn bị bỏ bình quanh 12–18 tháng.</li>
+      <li>Từ 12 tháng có thể chuyển sang sữa bò tươi nguyên kem làm đồ uống (NHS, WHO). Hỏi bác sĩ nhi trước khi đổi.</li>
+    </ul></div>
     <div class="box"><h3>Dị ứng</h3><ul>
       <li>Heo đã ăn được cá, trứng, tôm, đậu hũ, sữa chua, bột mì nên thực đơn giữ các món này.</li>
       <li>Thực đơn không có đậu phộng, các loại hạt, mè, cua, nghêu sò, mực.</li>
@@ -156,7 +191,8 @@ footer{color:var(--mute);font-size:14px}
 
 <section class="band" style="background:var(--orsoft)"><div class="wrap">
   <h2>Những điều mình đã giả định</h2>
-  <p class="as">Heo dậy khoảng 6:30, ngủ 2 giấc ngày và ngủ đêm khoảng 20:00. Nếu giờ khác, dời cả lịch theo.</p>
+  <p class="as">Heo uống sữa công thức hoàn toàn, 3 cữ: lúc mới dậy, sau giấc chiều và trước khi ngủ đêm.</p>
+  <p class="as">Heo dậy trong khoảng 7:30–8:00 (lịch lấy mốc 7:45), ngủ 2 giấc ngày và ngủ đêm khoảng 20:30. Dậy sớm hay muộn hơn thì dời cả lịch theo.</p>
   <p class="as">Lượng mỗi bữa (khoảng 150–200 g thức ăn, 25–40 g đạm) là mức tham khảo. Với BLW, bé tự quyết ăn bao nhiêu, cha mẹ quyết cho ăn món gì và lúc nào.</p>
   <p class="as">Tuần 1 bắt đầu thứ Hai 30/11/2026. Trang tự chọn tuần hiện tại theo ngày, hết tuần 4 thì quay lại tuần 1.</p>
   <p class="as">Mỗi tuần có 1 bữa mềm (súp hoặc cháo đặc) để bé tập tự xúc bằng thìa múc sẵn. Bỏ bữa này nếu nhà không muốn cho ăn cháo.</p>
@@ -167,6 +203,7 @@ footer{color:var(--mute);font-size:14px}
   <ul class="src">
     <li><a href="https://www.who.int/publications/i/item/9789240081864">WHO (2023), Guideline for complementary feeding of infants and young children 6–23 months</a> và <a href="https://ennonline.net/fex/72/who-guideline-for-complementary-feeding-of-infants-and-young-children">bản tóm tắt của ENN</a></li>
     <li><a href="https://www.vinmec.com/vie/bai-viet/tre-an-bo-sung-theo-tung-do-tuoi-tu-9-12-thang-vi">Vinmec: Trẻ ăn bổ sung từ 9–12 tháng</a></li>
+    <li><a href="https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/10-to-12-months/">NHS: Cho bé 10–12 tháng ăn gì</a></li>
     <li><a href="https://www.nhs.uk/best-start-in-life/baby/recipes-and-meal-ideas/sweet-potato-fingers/">NHS Start for Life: Sweet potato fingers</a></li>
     <li><a href="https://healthychildren.org/English/healthy-living/nutrition/Pages/Recommended-Drinks-for-Young-Children-Ages-0-5.aspx">AAP HealthyChildren: Đồ uống cho trẻ 0–5 tuổi</a> và <a href="https://healthychildren.org/English/healthy-living/nutrition/Pages/when-to-introduce-egg-peanut-butter-and-other-common-food-allergens-to-your-baby-food-allergy-prevention-tips.aspx">giới thiệu thực phẩm dễ dị ứng</a></li>
     <li><a href="https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/">AASM: Thời lượng ngủ khuyến nghị cho trẻ</a></li>
@@ -203,9 +240,9 @@ function render(){
  document.getElementById('wk-title').textContent='Thực đơn tuần '+(wk+1);
  document.getElementById('wk-dates').textContent='Từ '+fmt(s0)+' đến '+fmt(s1)+'. Bấm vào món để xem công thức. Trái cây tuần này: '+F.join(', ')+'.';
  document.getElementById('rc-title').textContent='Công thức tuần '+(wk+1);
- const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>phụ</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}"><img src="${pic(r.img)}" alt=""><div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
+ const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>10:00</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}"><img src="${pic(r.img)}" alt=""><div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
  document.getElementById('days').innerHTML=PAT.map((p,d)=>{const mk=x=>x==='s'?W.s:W.m[x];const fr=F[d%2].charAt(0).toUpperCase()+F[d%2].slice(1);const snack=d%2?`${fr} + sữa chua không đường`:fr;
-  return `<div class="day ${wk===curW&&d===curD?'today':''}"><h3>${DAYN[d]}<em>${wk===curW&&d===curD?'hôm nay':''}</em></h3>${row('Sáng',W.b[d%2])}${row('Trưa',mk(p[0]))}${row('Chiều',null,snack)}${row('Tối',mk(p[1]))}</div>`}).join('');
+  return `<div class="day ${wk===curW&&d===curD?'today':''}"><h3>${DAYN[d]}<em>${wk===curW&&d===curD?'hôm nay':''}</em></h3>${row('Sáng',W.b[d%2])}${row('Trưa',mk(p[0]))}${row('Bữa phụ',null,snack)}${row('Tối',mk(p[1]))}</div>`}).join('');
  document.getElementById('recipes').innerHTML=all.map(k=>card('r-'+k,R[k])).join('');
 }
 render();
