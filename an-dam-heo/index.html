@@ -197,7 +197,7 @@ footer{color:var(--mute);font-size:14px}
 <script>
 {
 const DMX='https://www.dienmayxanh.com/vao-bep/';
-fetch("menu.json").then(r=>r.json()).then(D=>{const R=D.recipes,SIDES=D.sides,FRUIT=D.fruit,WEEKS=D.weeks,PAT=D.pattern,SCHED=D.schedule;const [sy,sm,sd]=D.start.split("-").map(Number);
+fetch("menu.json").then(r=>r.json()).then(D=>{const R=D.recipes,SIDES=D.sides,FRUIT=D.fruit,WEEKS=D.weeks,SCHED=D.schedule;const [sy,sm,sd]=D.start.split("-").map(Number);
 const DAYN=['Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy','Chủ nhật'];
 const START=new Date(sy,sm-1,sd);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -216,15 +216,15 @@ function render(){
  const W=WEEKS[wk],F=FRUIT[wk];
  document.getElementById('chips').innerHTML=WEEKS.map((_,i)=>`<button class="chip" aria-pressed="${i===wk}" data-w="${i}">Tuần ${i+1}</button>`).join('')+`<span class="now">Tuần này: tuần ${curW+1}</span>`;
  const all=[...W.b,...W.m,W.s];
- document.getElementById('tray').innerHTML=all.slice(0,6).map(k=>`<a href="#r-${k}"><img src="${pic(R[k].img)}" alt=""><span>${esc(R[k].n)}</span></a>`).join('');
+ document.getElementById('tray').innerHTML=all.filter(k=>R[k].img).slice(0,6).map(k=>`<a href="#r-${k}"><img src="${pic(R[k].img)}" alt=""><span>${esc(R[k].n)}</span></a>`).join('');
  const cyc=Math.max(0,Math.floor(diff/28));
  const s0=new Date(START);s0.setDate(s0.getDate()+cyc*28+wk*7);const s1=new Date(s0);s1.setDate(s1.getDate()+6);
  document.getElementById('wk-title').textContent='Thực đơn tuần '+(wk+1);
  document.getElementById('wk-dates').textContent='Từ '+fmt(s0)+' đến '+fmt(s1)+'. Bấm vào món để xem công thức. Trái cây tuần này: '+F.join(', ')+'.';
  document.getElementById('rc-title').textContent='Công thức tuần '+(wk+1);
- const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>10:00</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}"><img src="${pic(r.img)}" alt=""><div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
- document.getElementById('days').innerHTML=PAT.map((p,d)=>{const mk=x=>x==='s'?W.s:W.m[x];const fr=F[d%2].charAt(0).toUpperCase()+F[d%2].slice(1);const snack=d%2?`${fr} + sữa chua không đường`:fr;
-  return `<div class="day ${wk===curW&&d===curD?'today':''}"><h3>${DAYN[d]}<em>${wk===curW&&d===curD?'hôm nay':''}</em></h3>${row('Sáng',W.b[d%2])}${row('Trưa',mk(p[0]))}${row('Bữa phụ',null,snack)}${row('Tối',mk(p[1]))}</div>`}).join('');
+ const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>10:00</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}">${r.img?`<img src="${pic(r.img)}" alt="">`:'<i>🍽️</i>'}<div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
+ document.getElementById('days').innerHTML=W.days.map((p,d)=>{const fr=F[d%2].charAt(0).toUpperCase()+F[d%2].slice(1);const snack=d%2?`${fr} + sữa chua không đường`:fr;
+  return `<div class="day ${wk===curW&&d===curD?'today':''}"><h3>${DAYN[d]}<em>${wk===curW&&d===curD?'hôm nay':''}</em></h3>${row('Sáng',p[0])}${row('Trưa',p[1])}${row('Bữa phụ',null,snack)}${row('Tối',p[2])}</div>`}).join('');
  document.getElementById('recipes').innerHTML=all.map(k=>card('r-'+k,R[k])).join('');
 }
 render();
