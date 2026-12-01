@@ -24,6 +24,21 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check menu.json is valid
         run: python3 -m json.tool an-dam-heo/menu.json > /dev/null
+      - name: Check menu rules (dishes exist, at most 1 egg dish per day)
+        run: |
+          python3 - <<'PY'
+          import json
+          j = json.load(open("an-dam-heo/menu.json"))
+          R = j["recipes"]
+          for w, wk in enumerate(j["weeks"], 1):
+              assert len(wk["days"]) == 7, f"tuần {w} phải có 7 ngày"
+              for d, day in enumerate(wk["days"], 1):
+                  for k in day:
+                      assert k in R, f"tuần {w} ngày {d}: không có món {k}"
+                  eggs = [k for k in day if R[k].get("egg")]
+                  assert len(eggs) <= 1, f"tuần {w} ngày {d}: quá nhiều món trứng {eggs}"
+          print("menu OK")
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

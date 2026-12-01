@@ -18,7 +18,8 @@
     "Để nguội bớt rồi mới đưa bé."
    ],
    "cut": "Bánh nhỏ cỡ lòng bàn tay hoặc cắt thanh 1,5 × 5 cm.",
-   "note": "Không thêm đường hay siro như ảnh gốc, độ ngọt có sẵn từ chuối."
+   "note": "Không thêm đường hay siro như ảnh gốc, độ ngọt có sẵn từ chuối.",
+   "egg": true
   },
   "trung_cuon_cbx": {
    "n": "Trứng cuộn cải bó xôi",
@@ -37,7 +38,8 @@
     "Đậy nắp thêm 1 phút cho trứng chín kỹ."
    ],
    "cut": "Cắt que dài 5 cm, dày 1,5 cm.",
-   "note": "Trứng phải chín kỹ, không để lòng đào."
+   "note": "Trứng phải chín kỹ, không để lòng đào.",
+   "egg": true
   },
   "bo_vien_cachua": {
    "n": "Bò viên que sốt cà chua",
@@ -47,7 +49,7 @@
    "ing": [
     "100 g thịt bò xay (đủ 2–3 bữa)",
     "2 thìa canh yến mạch cán hoặc cơm nguội (giúp viên mềm)",
-    "½ quả trứng",
+    "1 thìa canh bột mì (thay trứng để viên kết dính)",
     "1 quả cà chua chín",
     "1 thìa cà phê dầu ô liu"
    ],
@@ -58,7 +60,8 @@
     "Rưới chút sốt lên viên."
    ],
    "cut": "Nặn dạng que dài 5 cm, không vo tròn nhỏ.",
-   "note": "Viên hấp chín có thể chia hộp trữ đông, rã đông trong ngăn mát và hấp lại cho nóng đều."
+   "note": "Viên hấp chín có thể chia hộp trữ đông, rã đông trong ngăn mát và hấp lại cho nóng đều.",
+   "egg": true
   },
   "uc_ga_hap": {
    "n": "Gà hấp xé + cơm nắm",
@@ -77,7 +80,8 @@
     "Tay ướt nắm cơm thành nắm dài 5 cm."
    ],
    "cut": "Gà xé sợi to bằng ngón tay. Thịt đùi mềm hơn ức, bé dễ nhai hơn.",
-   "note": "Ảnh gốc có nước tương và hành, phần của Heo bỏ hết."
+   "note": "Ảnh gốc có nước tương và hành, phần của Heo bỏ hết.",
+   "egg": false
   },
   "cahoi_cam": {
    "n": "Cá hồi áp chảo sốt cam",
@@ -96,7 +100,8 @@
     "Tắt bếp, rưới nước cam, đảo 30 giây."
    ],
    "cut": "Thanh to bằng 2 ngón tay, hoặc bẻ vụn cho bé bốc.",
-   "note": "Không thêm đường như công thức gốc."
+   "note": "Không thêm đường như công thức gốc.",
+   "egg": false
   },
   "dauhu_hap_thit": {
    "n": "Đậu hũ hấp trứng thịt bằm",
@@ -115,7 +120,8 @@
     "Hấp 15–20 phút đến khi đông chắc. Để nguội cho dễ cắt."
    ],
    "cut": "Khối vuông 2–3 cm hoặc thanh. Món mềm, bé bốc hoặc tự xúc thìa.",
-   "note": "Ảnh gốc có nước sốt, phần của Heo để nguyên vị."
+   "note": "Ảnh gốc có nước sốt, phần của Heo để nguyên vị.",
+   "egg": true
   },
   "nui_bo": {
    "n": "Nui bò băm rau cải",
@@ -134,7 +140,8 @@
     "Trộn nui vào để bò bám vào nui."
    ],
    "cut": "Nui ống to, nui xoắn dễ bốc nhất.",
-   "note": "Ảnh gốc có tiêu và tương cà, phần của Heo bỏ hết."
+   "note": "Ảnh gốc có tiêu và tương cà, phần của Heo bỏ hết.",
+   "egg": false
   },
   "thit_vien": {
    "n": "Thịt heo viên hấp rau củ",
@@ -153,7 +160,8 @@
     "Hấp 15 phút."
    ],
    "cut": "Que dài 5 cm.",
-   "note": "Ăn kèm cơm nắm và rau củ hấp."
+   "note": "Ăn kèm cơm nắm và rau củ hấp.",
+   "egg": false
   },
   "cha_cahoi": {
    "n": "Chả cá hồi khoai tây",
@@ -172,7 +180,8 @@
     "Áp chảo ít dầu, lửa nhỏ, mỗi mặt 2 phút."
    ],
    "cut": "Bánh dẹt cắt đôi thành thanh.",
-   "note": "Ớt chuông không cay, có thể dùng hoặc bỏ."
+   "note": "Ớt chuông không cay, có thể dùng hoặc bỏ.",
+   "egg": false
   },
   "dauhu_tom": {
    "n": "Đậu hũ hấp tôm",
@@ -190,7 +199,8 @@
     "Hấp 10–12 phút đến khi tôm đỏ và chín hẳn."
    ],
    "cut": "Khoanh đậu cắt đôi cho vừa tay bé.",
-   "note": "Ảnh gốc có nước sốt và tôm nguyên con, phần của Heo băm tôm và không sốt."
+   "note": "Ảnh gốc có nước sốt và tôm nguyên con, phần của Heo băm tôm và không sốt.",
+   "egg": false
   },
   "mi_y_bo": {
    "n": "Mì Ý sốt bò bằm cà chua",
@@ -211,7 +221,8 @@
     "Trộn mì với sốt."
    ],
    "cut": "Sợi dài 5 cm, bé bốc cả nắm.",
-   "note": "Không rắc phô mai bào (nhiều muối)."
+   "note": "Không rắc phô mai bào (nhiều muối).",
+   "egg": false
   },
   "com_nam": {
    "n": "Cơm nắm gà xé rau củ",
@@ -228,7 +239,8 @@
     "Tay ướt hoặc lót màng bọc thực phẩm, nắm chặt thành nắm dài 5 cm."
    ],
    "cut": "Nắm dài cỡ ngón tay, nén chặt để không vỡ khi bé cầm.",
-   "note": "Không lăn mè hay cuốn rong biển như cơm nắm người lớn (mè dễ dị ứng, rong biển nhiều muối)."
+   "note": "Không lăn mè hay cuốn rong biển như cơm nắm người lớn (mè dễ dị ứng, rong biển nhiều muối).",
+   "egg": false
   },
   "cha_ca_basa": {
    "n": "Chả cá basa hấp sốt cà chua",
@@ -247,7 +259,8 @@
     "Làm sốt cà chua như món bò viên, rưới một ít lên."
    ],
    "cut": "Thanh dài 5 cm.",
-   "note": "Ảnh gốc là món người lớn kho đậm, phần của Heo chỉ hấp và sốt cà chua nhạt."
+   "note": "Ảnh gốc là món người lớn kho đậm, phần của Heo chỉ hấp và sốt cà chua nhạt.",
+   "egg": false
   },
   "com_chien_trung": {
    "n": "Cơm rang trứng rau củ nắm",
@@ -267,7 +280,8 @@
     "Nén thành nắm nhỏ."
    ],
    "cut": "Nắm dài 5 cm. Đậu Hà Lan dập dẹt.",
-   "note": "Không dùng tỏi phi, hạt nêm như công thức gốc."
+   "note": "Không dùng tỏi phi, hạt nêm như công thức gốc.",
+   "egg": true
   },
   "trung_cuon_bo": {
    "n": "Trứng cuộn thịt bò rau củ",
@@ -286,7 +300,8 @@
     "Đậy nắp 1–2 phút cho trứng chín kỹ."
    ],
    "cut": "Khoanh dày 2 cm hoặc cắt thanh.",
-   "note": "Không chấm tương cà, mayonnaise như ảnh gốc."
+   "note": "Không chấm tương cà, mayonnaise như ảnh gốc.",
+   "egg": true
   },
   "mi_y_thitvien": {
    "n": "Mì Ý gà viên sốt cà chua",
@@ -305,7 +320,8 @@
     "Luộc mì thật mềm, cắt khúc 5 cm, trộn sốt."
    ],
    "cut": "Viên dạng que, không vo tròn.",
-   "note": "Không phô mai, không lá húng như ảnh."
+   "note": "Không phô mai, không lá húng như ảnh.",
+   "egg": false
   },
   "tom_hap": {
    "n": "Tôm hấp + khoai lang hấp",
@@ -321,7 +337,8 @@
     "Hấp tôm 5–6 phút đến đỏ đều, khoai lang hấp 15 phút."
    ],
    "cut": "Tôm cắt dọc làm đôi. Nếu bé chưa nhai được thì băm nhỏ trộn khoai nghiền nặn viên.",
-   "note": "Ảnh gốc là đĩa tôm người lớn chỉ để minh họa nguyên liệu."
+   "note": "Ảnh gốc là đĩa tôm người lớn chỉ để minh họa nguyên liệu.",
+   "egg": false
   },
   "dauhu_bongcai": {
    "n": "Đậu hũ áp chảo, bông cải và cà rốt hấp",
@@ -340,7 +357,8 @@
     "Bông cải tách bông để nguyên cuống làm tay cầm; cà rốt cắt thanh. Hấp 8–10 phút đến mềm."
    ],
    "cut": "Bông cải giữ cuống dài để bé cầm như \"cây kem\".",
-   "note": "Ảnh gốc là món xào người lớn, phần của Heo hấp không gia vị."
+   "note": "Ảnh gốc là món xào người lớn, phần của Heo hấp không gia vị.",
+   "egg": false
   },
   "banh_yenmach": {
    "n": "Bánh yến mạch rau củ",
@@ -358,7 +376,8 @@
     "Áp chảo mỗi bánh 1 thìa canh, lửa nhỏ, 2–3 phút mỗi mặt."
    ],
    "cut": "Bánh nhỏ hoặc cắt thanh.",
-   "note": "Có thể làm sẵn tối hôm trước, sáng hấp lại."
+   "note": "Có thể làm sẵn tối hôm trước, sáng hấp lại.",
+   "egg": true
   },
   "khoailang_nuong": {
    "n": "Khoai lang nướng que + sữa chua",
@@ -376,7 +395,8 @@
     "Để nguội, thấm bớt dầu bằng giấy."
    ],
    "cut": "Que to cỡ ngón tay người lớn.",
-   "note": "Chấm sữa chua nguyên chất không đường."
+   "note": "Chấm sữa chua nguyên chất không đường.",
+   "egg": false
   },
   "banh_raucu": {
    "n": "Bánh rau củ áp chảo",
@@ -394,7 +414,8 @@
     "Áp chảo chống dính, mỗi bánh 1 thìa canh, lửa nhỏ, 2 phút mỗi mặt."
    ],
    "cut": "Bánh cỡ lòng bàn tay, cắt đôi.",
-   "note": "Mỗi lần đổi màu rau để bé không ngán."
+   "note": "Mỗi lần đổi màu rau để bé không ngán.",
+   "egg": true
   },
   "banhmi_bo": {
    "n": "Bánh mì nướng phết bơ",
@@ -411,7 +432,8 @@
     "Dằm bơ, phết dày lên bánh."
    ],
    "cut": "Cắt thanh rộng 2 cm.",
-   "note": "Ảnh gốc có rắc mè, không rắc mè cho Heo. Bánh mì có sẵn muối, nên chỉ ăn 1 lần trong tuần."
+   "note": "Ảnh gốc có rắc mè, không rắc mè cho Heo. Bánh mì có sẵn muối, nên chỉ ăn 1 lần trong tuần.",
+   "egg": false
   },
   "khoaitay_trung": {
    "n": "Bánh khoai tây trứng",
@@ -429,7 +451,8 @@
     "Dàn mỏng trên chảo, lửa nhỏ, đậy nắp, mỗi mặt 4–5 phút đến chín vàng."
    ],
    "cut": "Cắt tam giác nhỏ hoặc thanh.",
-   "note": "Ảnh gốc có rắc mè, phần của Heo không rắc."
+   "note": "Ảnh gốc có rắc mè, phần của Heo không rắc.",
+   "egg": true
   },
   "banh_chuoi": {
    "n": "Bánh chuối bột gạo hấp",
@@ -448,7 +471,8 @@
     "Để nguội hẳn rồi cắt."
    ],
    "cut": "Thanh 1,5 × 5 cm.",
-   "note": "Không đường, không nước cốt dừa."
+   "note": "Không đường, không nước cốt dừa.",
+   "egg": false
   },
   "sup_ga": {
    "n": "Súp gà khoai tây đặc",
@@ -460,8 +484,7 @@
     "30 g thịt gà",
     "50 g khoai tây",
     "20 g cà rốt",
-    "150 ml nước",
-    "½ quả trứng (tùy chọn)"
+    "150 ml nước"
    ],
    "st": [
     "Luộc gà, khoai, cà rốt đến nhừ. Gà xé nhỏ.",
@@ -469,7 +492,8 @@
     "Đánh trứng vào khi súp đang sôi, khuấy đều."
    ],
    "cut": "Múc sẵn vào thìa để bé tự cầm thìa đưa lên miệng.",
-   "note": "Nấu đặc để bám thìa."
+   "note": "Nấu đặc để bám thìa.",
+   "egg": false
   },
   "bo_bido": {
    "n": "Cháo đặc bò bí đỏ",
@@ -489,7 +513,8 @@
     "Tắt bếp, thêm dầu."
    ],
    "cut": "Thìa múc sẵn để bé tự cầm.",
-   "note": "Bữa mềm duy nhất của tuần."
+   "note": "Bữa mềm duy nhất của tuần.",
+   "egg": false
   },
   "ga_carot": {
    "n": "Cháo đặc gà cà rốt",
@@ -509,7 +534,8 @@
     "Tắt bếp, thêm dầu."
    ],
    "cut": "Thìa múc sẵn để bé tự cầm.",
-   "note": "Bữa mềm duy nhất của tuần."
+   "note": "Bữa mềm duy nhất của tuần.",
+   "egg": false
   },
   "cahoi": {
    "n": "Cháo đặc cá hồi cải bó xôi",
@@ -527,7 +553,329 @@
     "Nấu cháo với cải 2 phút, cho cá vào khuấy đều."
    ],
    "cut": "Thìa múc sẵn để bé tự cầm.",
-   "note": "Cá hồi đã có chất béo, không cần thêm dầu."
+   "note": "Cá hồi đã có chất béo, không cần thêm dầu.",
+   "egg": false
+  },
+  "banhmi_trung": {
+   "n": "Bánh mì nhúng trứng áp chảo",
+   "p": "Trứng + bột mì",
+   "ing": [
+    "1 lát bánh mì sandwich ít muối, để qua đêm cho hơi khô",
+    "1 quả trứng gà",
+    "2 thìa canh sữa công thức đã pha",
+    "½ thìa cà phê dầu ăn"
+   ],
+   "st": [
+    "Đánh tan trứng với sữa công thức.",
+    "Cắt bánh mì thành 3 thanh, nhúng cho thấm đều hai mặt.",
+    "Chảo chống dính lửa nhỏ, quét dầu, áp chảo mỗi mặt 2–3 phút đến khi trứng chín kỹ, không còn ướt bên trong."
+   ],
+   "cut": "Thanh rộng 2 cm, dài 5–6 cm.",
+   "note": "Không rưới mật ong hay siro: mật ong cấm trước 1 tuổi. Có thể chấm sữa chua không đường.",
+   "img": "",
+   "src": "",
+   "egg": true
+  },
+  "banh_bido": {
+   "n": "Bánh bí đỏ hấp",
+   "p": "Bột mì",
+   "ing": [
+    "100 g bí đỏ hấp chín, nghiền",
+    "5 thìa canh bột mì (~50 g)",
+    "3 thìa canh sữa công thức đã pha",
+    "½ thìa cà phê bột nở (baking powder)"
+   ],
+   "st": [
+    "Trộn bí đỏ với sữa công thức, rây bột mì và bột nở vào, trộn vừa đều thành bột đặc.",
+    "Đổ khuôn nhỏ hoặc khay dày khoảng 2 cm.",
+    "Hấp 20–25 phút, xiên tăm không dính là chín. Để nguội rồi cắt."
+   ],
+   "cut": "Thanh 1,5 × 5 cm, mềm, bóp nhẹ là nát.",
+   "note": "Bí đỏ đã ngọt nên không cần đường. Làm một mẻ ăn 2 ngày, cất tủ lạnh, hấp lại trước khi ăn.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "muffin_trung": {
+   "n": "Bánh trứng nướng rau củ (muffin trứng)",
+   "p": "Trứng",
+   "ing": [
+    "2 quả trứng",
+    "30 g rau củ băm nhỏ: ớt chuông đỏ, bông cải xanh, cà rốt",
+    "1 thìa canh sữa công thức đã pha",
+    "Vài giọt dầu ăn quét khuôn"
+   ],
+   "st": [
+    "Hấp mềm rau củ 5 phút, băm nhỏ.",
+    "Đánh trứng với sữa, trộn rau củ vào.",
+    "Đổ khuôn muffin nhỏ đã quét dầu, khoảng 2/3 khuôn.",
+    "Nướng 180°C 15–18 phút (nồi chiên không dầu 160°C, 12 phút) đến khi chín đặc hoàn toàn."
+   ],
+   "cut": "Bánh cả cái cho bé cầm, hoặc bổ làm 4 múi.",
+   "note": "Có thể làm sẵn 6 cái, cất tủ lạnh 2 ngày, hâm lại cho ấm.",
+   "img": "",
+   "src": "",
+   "egg": true
+  },
+  "crepe_chuoi": {
+   "n": "Bánh crepe cuộn chuối",
+   "p": "Bột mì",
+   "ing": [
+    "4 thìa canh bột mì (~40 g)",
+    "80 ml sữa công thức đã pha",
+    "½ thìa cà phê dầu ăn trộn vào bột",
+    "½ quả chuối chín"
+   ],
+   "st": [
+    "Đánh đều bột mì, sữa và dầu thành bột lỏng mịn, để 10 phút.",
+    "Chảo chống dính lửa nhỏ, tráng thật mỏng, chín mỗi mặt khoảng 1 phút.",
+    "Phết chuối nghiền lên bánh, cuộn tròn."
+   ],
+   "cut": "Cắt khúc dài 4–5 cm.",
+   "note": "Bản không trứng, để ngày đó còn suất trứng cho bữa khác. Không dùng sô-cô-la, mứt hay đường.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "banh_khoailang": {
+   "n": "Bánh khoai lang yến mạch",
+   "p": "Yến mạch",
+   "ing": [
+    "120 g khoai lang hấp chín, nghiền",
+    "4 thìa canh yến mạch cán (~30 g)",
+    "½ thìa cà phê dầu ăn"
+   ],
+   "st": [
+    "Trộn khoai lang với yến mạch, để 10 phút cho yến mạch hút ẩm.",
+    "Viên dẹt cỡ lòng bàn tay bé, dày 1 cm.",
+    "Áp chảo lửa nhỏ, mỗi mặt 3 phút, hoặc nướng 180°C 15 phút."
+   ],
+   "cut": "Bánh tròn dẹt hoặc cắt thanh.",
+   "note": "Không cần trứng, khoai lang tự kết dính. Ăn kèm vài lát chuối.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "banh_tao_yenmach": {
+   "n": "Bánh yến mạch táo nướng",
+   "p": "Sữa chua",
+   "ing": [
+    "5 thìa canh yến mạch cán (~40 g)",
+    "½ quả táo bào nhỏ",
+    "1 quả chuối chín nghiền",
+    "Sữa chua không đường để chấm"
+   ],
+   "st": [
+    "Trộn yến mạch, táo và chuối, để 10 phút.",
+    "Dàn khay lót giấy dày 1,5 cm.",
+    "Nướng 180°C khoảng 20–25 phút đến khi chắc mặt. Để nguội hẳn rồi cắt."
+   ],
+   "cut": "Thanh 1,5 × 5 cm.",
+   "note": "Chuối thay trứng làm chất kết dính. Làm sẵn ăn 2 bữa sáng.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "dauhu_lanbot": {
+   "n": "Đậu hũ áp chảo lăn bột",
+   "p": "Đậu hũ",
+   "ing": [
+    "½ bìa đậu hũ trắng chắc (~100 g)",
+    "2 thìa canh bột mì",
+    "1 thìa cà phê dầu ăn",
+    "Vài lát bơ hoặc chuối ăn kèm"
+   ],
+   "st": [
+    "Cắt đậu thành thanh, thấm thật khô bằng giấy.",
+    "Lăn nhẹ qua bột mì cho có lớp áo mỏng.",
+    "Áp chảo lửa nhỏ đến vàng đều các mặt."
+   ],
+   "cut": "Thanh 1,5 × 5 cm. Lớp bột giúp bé cầm không bị nát.",
+   "note": "Chọn đậu hũ trắng, không dùng đậu chiên sẵn.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "mi_udon_dauhu": {
+   "n": "Mì udon trộn đậu hũ rau",
+   "p": "Bột mì + đậu hũ",
+   "ing": [
+    "50 g mì udon tươi (loại ít muối)",
+    "50 g đậu hũ trắng",
+    "30 g bí ngòi hoặc cải ngọt thái sợi",
+    "1 thìa cà phê dầu ăn"
+   ],
+   "st": [
+    "Luộc mì theo hướng dẫn, xả nước lạnh, để ráo.",
+    "Áp chảo đậu hũ cắt thanh nhỏ cho vàng.",
+    "Xào nhanh rau với chút dầu cho mềm, trộn mì, đậu và rau."
+   ],
+   "cut": "Sợi mì dài 5–7 cm để bé bốc cả nắm, đậu thanh 1 × 4 cm.",
+   "note": "Không dùng gói gia vị hay nước tương đi kèm mì.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "tom_vien_bingoi": {
+   "n": "Tôm viên bí ngòi áp chảo",
+   "p": "Tôm",
+   "ing": [
+    "100 g tôm bóc vỏ, bỏ chỉ",
+    "50 g bí ngòi bào, vắt ráo",
+    "2 thìa canh bột mì",
+    "1 thìa cà phê dầu ăn"
+   ],
+   "st": [
+    "Băm hoặc xay tôm, trộn bí ngòi và bột mì (không dùng trứng).",
+    "Nặn viên dẹt dài cỡ ngón tay.",
+    "Áp chảo lửa nhỏ, mỗi mặt 3 phút, hoặc hấp 10 phút rồi áp chảo sơ."
+   ],
+   "cut": "Thanh dẹt dài 5 cm.",
+   "note": "Ăn kèm cơm nắm và cà rốt hấp que.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "heo_ham_khoaitay": {
+   "n": "Thịt heo hầm khoai tây cà rốt",
+   "p": "Heo",
+   "ing": [
+    "100 g thịt nạc vai",
+    "1 củ khoai tây nhỏ",
+    "½ củ cà rốt",
+    "1 thìa cà phê dầu ăn"
+   ],
+   "st": [
+    "Cắt thịt khúc to, hầm với nước 40–50 phút đến khi xé được bằng thìa.",
+    "Cho khoai tây, cà rốt cắt que to vào hầm thêm 15 phút cho mềm.",
+    "Vớt ra để ráo, xé thịt theo thớ."
+   ],
+   "cut": "Thịt xé sợi to, khoai và cà rốt que 5 cm, bóp nhẹ là nát.",
+   "note": "Nước hầm không nêm, dùng để làm ẩm cơm nắm.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "dauhu_sot_cachua": {
+   "n": "Đậu hũ sốt cà chua thịt bằm",
+   "p": "Đậu hũ + heo",
+   "ing": [
+    "½ bìa đậu hũ trắng",
+    "40 g thịt heo bằm",
+    "1 quả cà chua chín, bỏ vỏ và hạt",
+    "1 thìa cà phê dầu ăn",
+    "Cơm nắm ăn kèm"
+   ],
+   "st": [
+    "Áp chảo đậu cắt khối cho se mặt.",
+    "Phi nhẹ thịt bằm với dầu, cho cà chua băm vào nấu thành sốt sệt.",
+    "Cho đậu vào rim nhỏ lửa 3 phút."
+   ],
+   "cut": "Đậu khối thanh 1,5 × 4 cm. Sốt để bé chấm hoặc trộn cơm nắm.",
+   "note": "Không nêm, vị chua ngọt tự nhiên của cà chua là đủ.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "bo_ham_carot": {
+   "n": "Bò hầm mềm cà rốt khoai lang",
+   "p": "Bò",
+   "ing": [
+    "100 g thịt bò bắp",
+    "½ củ cà rốt",
+    "1 củ khoai lang nhỏ",
+    "1 thìa cà phê dầu ăn"
+   ],
+   "st": [
+    "Cắt bò khúc to, hầm 60–90 phút (nồi áp suất 25 phút) đến mềm rục.",
+    "Cho cà rốt và khoai lang cắt que vào hầm thêm 15 phút.",
+    "Xé bò thành sợi to."
+   ],
+   "cut": "Bò xé sợi to cỡ ngón tay, rau củ que 5 cm.",
+   "note": "Bò phải mềm đến mức bóp bằng hai ngón là nát; bò dai dễ gây hóc.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "ga_vien_bido": {
+   "n": "Gà viên bí đỏ hấp",
+   "p": "Gà",
+   "ing": [
+    "100 g ức hoặc đùi gà xay",
+    "50 g bí đỏ hấp nghiền",
+    "1–2 thìa canh bột mì",
+    "Vài giọt dầu ăn"
+   ],
+   "st": [
+    "Trộn gà, bí đỏ và bột mì (không cần trứng).",
+    "Nặn viên dài cỡ ngón tay.",
+    "Hấp 12–15 phút đến chín kỹ, có thể áp chảo sơ cho đẹp."
+   ],
+   "cut": "Viên dài 5 cm, dày 2 cm.",
+   "note": "Màu cam vàng bắt mắt, bé dễ thích.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "ca_dieuhong_hap": {
+   "n": "Cá diêu hồng hấp + cơm nắm bông cải",
+   "p": "Cá",
+   "ing": [
+    "100 g phi lê cá diêu hồng",
+    "80 g cơm",
+    "30 g bông cải xanh hấp băm nhỏ",
+    "Vài lát gừng khi hấp (bỏ ra trước khi ăn)"
+   ],
+   "st": [
+    "Hấp cá với gừng 8–10 phút, gỡ thật kỹ xương.",
+    "Trộn cơm với bông cải và một ít cá, nắm thành thanh.",
+    "Phần cá còn lại để miếng to cho bé tự bốc."
+   ],
+   "cut": "Cá miếng to cỡ ngón tay, cơm nắm thanh 5 cm.",
+   "note": "Kiểm tra xương bằng tay trước khi đưa bé.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "nui_cahoi_bido": {
+   "n": "Nui sò sốt bí đỏ cá hồi",
+   "p": "Cá + bột mì",
+   "ing": [
+    "40 g nui sò hoặc nui xoắn to",
+    "60 g cá hồi",
+    "60 g bí đỏ",
+    "2 thìa canh sữa công thức đã pha"
+   ],
+   "st": [
+    "Luộc nui chín mềm.",
+    "Hấp cá hồi và bí đỏ, xay bí với sữa thành sốt.",
+    "Trộn nui với sốt, rắc cá hồi gỡ vụn lên."
+   ],
+   "cut": "Nui to bé bốc từng cái; cá hồi miếng to.",
+   "note": "Chọn nui to vừa tay, không dùng nui nhỏ hạt.",
+   "img": "",
+   "src": "",
+   "egg": false
+  },
+  "com_nam_tom": {
+   "n": "Cơm nắm tôm bông cải",
+   "p": "Tôm",
+   "ing": [
+    "80 g cơm dẻo",
+    "60 g tôm bóc vỏ hấp băm",
+    "30 g bông cải và cà rốt hấp băm",
+    "Vài giọt dầu ăn"
+   ],
+   "st": [
+    "Trộn cơm còn ấm với tôm và rau.",
+    "Nắm thành thanh dài hoặc viên dẹt.",
+    "Áp chảo sơ cho mặt se lại, bé cầm không vỡ."
+   ],
+   "cut": "Thanh 2 × 5 cm.",
+   "note": "Không rắc rong biển hay mè.",
+   "img": "",
+   "src": "",
+   "egg": false
   }
  },
  "sides": [
@@ -582,87 +930,221 @@
  ],
  "weeks": [
   {
-   "b": [
-    "pancake",
-    "trung_cuon_cbx"
-   ],
    "m": [
     "bo_vien_cachua",
     "uc_ga_hap",
     "cahoi_cam",
-    "dauhu_hap_thit"
+    "dauhu_hap_thit",
+    "tom_vien_bingoi",
+    "heo_ham_khoaitay"
    ],
-   "s": "sup_ga"
+   "s": "sup_ga",
+   "days": [
+    [
+     "trung_cuon_cbx",
+     "uc_ga_hap",
+     "tom_vien_bingoi"
+    ],
+    [
+     "banh_bido",
+     "dauhu_hap_thit",
+     "uc_ga_hap"
+    ],
+    [
+     "pancake",
+     "tom_vien_bingoi",
+     "cahoi_cam"
+    ],
+    [
+     "dauhu_lanbot",
+     "heo_ham_khoaitay",
+     "bo_vien_cachua"
+    ],
+    [
+     "pancake",
+     "sup_ga",
+     "cahoi_cam"
+    ],
+    [
+     "banh_bido",
+     "dauhu_hap_thit",
+     "heo_ham_khoaitay"
+    ],
+    [
+     "trung_cuon_cbx",
+     "cahoi_cam",
+     "tom_vien_bingoi"
+    ]
+   ],
+   "b": [
+    "pancake",
+    "trung_cuon_cbx",
+    "banh_bido",
+    "dauhu_lanbot"
+   ]
   },
   {
-   "b": [
-    "banh_yenmach",
-    "khoailang_nuong"
-   ],
    "m": [
     "nui_bo",
     "thit_vien",
     "cha_cahoi",
-    "dauhu_tom"
+    "dauhu_tom",
+    "dauhu_sot_cachua",
+    "bo_ham_carot"
    ],
-   "s": "bo_bido"
+   "s": "bo_bido",
+   "days": [
+    [
+     "muffin_trung",
+     "thit_vien",
+     "cha_cahoi"
+    ],
+    [
+     "banh_yenmach",
+     "bo_ham_carot",
+     "dauhu_sot_cachua"
+    ],
+    [
+     "khoailang_nuong",
+     "nui_bo",
+     "dauhu_tom"
+    ],
+    [
+     "banh_yenmach",
+     "thit_vien",
+     "bo_ham_carot"
+    ],
+    [
+     "crepe_chuoi",
+     "bo_bido",
+     "cha_cahoi"
+    ],
+    [
+     "muffin_trung",
+     "dauhu_tom",
+     "thit_vien"
+    ],
+    [
+     "khoailang_nuong",
+     "dauhu_sot_cachua",
+     "nui_bo"
+    ]
+   ],
+   "b": [
+    "banh_yenmach",
+    "khoailang_nuong",
+    "muffin_trung",
+    "crepe_chuoi"
+   ]
   },
   {
-   "b": [
-    "banh_raucu",
-    "banhmi_bo"
-   ],
    "m": [
     "mi_y_bo",
     "com_nam",
     "cha_ca_basa",
-    "com_chien_trung"
+    "com_chien_trung",
+    "ga_vien_bido",
+    "ca_dieuhong_hap"
    ],
-   "s": "ga_carot"
+   "s": "ga_carot",
+   "days": [
+    [
+     "banhmi_bo",
+     "com_chien_trung",
+     "ga_vien_bido"
+    ],
+    [
+     "banh_raucu",
+     "ca_dieuhong_hap",
+     "mi_y_bo"
+    ],
+    [
+     "banh_khoailang",
+     "cha_ca_basa",
+     "com_nam"
+    ],
+    [
+     "banhmi_bo",
+     "ga_vien_bido",
+     "com_chien_trung"
+    ],
+    [
+     "banhmi_trung",
+     "ga_carot",
+     "mi_y_bo"
+    ],
+    [
+     "banh_raucu",
+     "com_nam",
+     "cha_ca_basa"
+    ],
+    [
+     "banhmi_trung",
+     "mi_y_bo",
+     "ca_dieuhong_hap"
+    ]
+   ],
+   "b": [
+    "banh_raucu",
+    "banhmi_bo",
+    "banhmi_trung",
+    "banh_khoailang"
+   ]
   },
   {
-   "b": [
-    "khoaitay_trung",
-    "banh_chuoi"
-   ],
    "m": [
     "trung_cuon_bo",
     "mi_y_thitvien",
     "tom_hap",
-    "dauhu_bongcai"
+    "dauhu_bongcai",
+    "nui_cahoi_bido",
+    "com_nam_tom"
    ],
-   "s": "cahoi"
+   "s": "cahoi",
+   "days": [
+    [
+     "banh_chuoi",
+     "trung_cuon_bo",
+     "mi_y_thitvien"
+    ],
+    [
+     "khoaitay_trung",
+     "com_nam_tom",
+     "nui_cahoi_bido"
+    ],
+    [
+     "mi_udon_dauhu",
+     "mi_y_thitvien",
+     "dauhu_bongcai"
+    ],
+    [
+     "banh_tao_yenmach",
+     "tom_hap",
+     "com_nam_tom"
+    ],
+    [
+     "khoaitay_trung",
+     "cahoi",
+     "nui_cahoi_bido"
+    ],
+    [
+     "banh_chuoi",
+     "tom_hap",
+     "dauhu_bongcai"
+    ],
+    [
+     "mi_udon_dauhu",
+     "trung_cuon_bo",
+     "mi_y_thitvien"
+    ]
+   ],
+   "b": [
+    "khoaitay_trung",
+    "banh_chuoi",
+    "mi_udon_dauhu",
+    "banh_tao_yenmach"
+   ]
   }
- ],
- "pattern": [
-  [
-   0,
-   1
-  ],
-  [
-   2,
-   3
-  ],
-  [
-   1,
-   2
-  ],
-  [
-   3,
-   0
-  ],
-  [
-   "s",
-   1
-  ],
-  [
-   2,
-   0
-  ],
-  [
-   1,
-   3
-  ]
  ],
  "schedule": [
   [
@@ -726,5 +1208,5 @@
   ]
  ],
  "start": "2026-11-30",
- "_readme": "Sửa file này để đổi thực đơn. recipes: món ăn (img = tên file trong img/, src = slug bài Điện Máy Xanh). weeks: 4 tuần, b = 2 món sáng, m = 4 món chính, s = bữa mềm. pattern: thứ tự món chính trưa/tối theo ngày (số = vị trí trong m, \"s\" = bữa mềm). fruit: trái cây từng tuần. start: thứ Hai bắt đầu tuần 1."
+ "_readme": "Sửa file này để đổi thực đơn. recipes: món ăn (img = tên file trong img/, để trống nếu chưa có ảnh; src = slug bài Điện Máy Xanh; egg = món có trứng). weeks: 4 tuần, b = món sáng, m = món chính, s = bữa mềm, days = 7 ngày [sáng, trưa, tối] từ thứ Hai. Quy tắc: mỗi ngày tối đa 1 món có trứng, không lặp món ở 2 bữa liền nhau. fruit: trái cây từng tuần. start: thứ Hai bắt đầu tuần 1."
 }
