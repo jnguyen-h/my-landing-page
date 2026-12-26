@@ -7,7 +7,7 @@
    "p": "Bột mì",
    "ing": [
     "100 g bột mì",
-    "50 ml sữa (công thức hoặc sữa tươi nguyên kem)",
+    "50 ml sữa tươi nguyên kem không đường",
     "1 g men nở",
     "60 g bí đỏ hấp nghiền"
    ],
@@ -38,7 +38,7 @@
     "Chảo chống dính lửa nhỏ, mỗi bánh 1 thìa canh, chín vàng mỗi mặt khoảng 2 phút."
    ],
    "cut": "Bánh cỡ lòng bàn tay, hoặc cắt thanh 2 × 5 cm.",
-   "note": "Không rưới siro. Sau 1 tuổi vẫn chưa cần thêm đường.",
+   "note": "Không rưới siro. Heo đã 1 tuổi nhưng vẫn chưa cần thêm đường.",
    "egg": true
   },
   "yenmach_nuong": {
@@ -50,7 +50,7 @@
     "80 g yến mạch cán",
     "1 quả chuối chín nghiền",
     "½ quả táo bào",
-    "120 ml sữa (công thức hoặc sữa tươi nguyên kem)"
+    "120 ml sữa tươi nguyên kem không đường"
    ],
    "st": [
     "Trộn đều, để 10 phút cho yến mạch nở.",
@@ -170,7 +170,7 @@
     "Tráng mỏng lửa nhỏ, rắc phô mai, cuộn lại, đậy nắp thêm 1 phút."
    ],
    "cut": "Cắt khúc 4–5 cm.",
-   "note": "Phô mai có muối nên chỉ dùng 1 thìa. Từ 1 tuổi bé có thể ăn phô mai thanh trùng.",
+   "note": "Phô mai có muối nên chỉ dùng 1 thìa. Heo đã 1 tuổi nên ăn được phô mai thanh trùng.",
    "egg": true
   },
   "banhmi_bido": {
@@ -822,7 +822,7 @@
     "Chan canh vào cơm nát cho bé tự xúc."
    ],
    "cut": "Bé tự xúc bằng thìa.",
-   "note": "Từ 1 tuổi bé tập dần ăn cơm nát như cả nhà.",
+   "note": "Heo tập dần ăn cơm nát như cả nhà.",
    "soft": true,
    "egg": false
   }
@@ -1099,7 +1099,7 @@
   [
    "7:45",
    "Thức dậy, uống sữa",
-   "Khoảng 120–150 ml bằng cốc. Trước 1 tuổi là sữa công thức, sau 1 tuổi có thể là sữa tươi nguyên kem"
+   "Khoảng 120–150 ml sữa tươi nguyên kem không đường, uống bằng cốc. Trong 1–2 tuần đầu trộn dần với sữa công thức"
   ],
   [
    "8:30",
