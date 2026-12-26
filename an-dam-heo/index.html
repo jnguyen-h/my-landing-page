@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Thực đơn BLW của Heo</title>
-<meta name="description" content="Thời gian biểu, thực đơn ăn dặm tự chỉ huy 4 tuần và công thức không gia vị cho bé tròn 1 tuổi.">
+<meta name="description" content="Thời gian biểu, thực đơn ăn dặm tự chỉ huy 6 tuần và công thức không gia vị cho bé tròn 1 tuổi.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -117,7 +117,7 @@ footer{color:var(--mute);font-size:14px}
     <rect x="98" y="62" width="6" height="40" rx="3" fill="#1f8a6e" transform="rotate(18 101 82)"/>
     <ellipse cx="96" cy="58" rx="9" ry="12" fill="#7fe0c4" transform="rotate(18 96 58)"/>
   </svg></div>
-  <p class="sub">Bé gái tròn 1 tuổi · ăn dặm tự chỉ huy · không muối, đường, nước mắm, hạt nêm. Mỗi tuần một bộ món mới, xoay vòng 4 tuần.</p>
+  <p class="sub">Bé gái tròn 1 tuổi · ăn dặm tự chỉ huy · không muối, đường, nước mắm, hạt nêm. Mỗi tuần một bộ món mới, xoay vòng 6 tuần.</p>
   <div class="chips" id="chips" role="group" aria-label="Chọn tuần"></div>
   <div class="tray" id="tray"></div>
   <div class="facts">
@@ -148,7 +148,7 @@ footer{color:var(--mute);font-size:14px}
 </div></section>
 
 <section class="band"><div class="wrap">
-  <h2>Món phụ dùng chung cả 4 tuần</h2>
+  <h2>Món phụ dùng chung cả 6 tuần</h2>
   <div class="recipes" id="sides"></div>
 </div></section>
 
@@ -204,10 +204,10 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const pic=k=>k?'img/'+k+'.webp':'';
 const today=new Date();today.setHours(0,0,0,0);
 const diff=Math.floor((today-START)/864e5);
-const curW=diff>=0?Math.floor(diff/7)%4:0;
+const curW=diff>=0?Math.floor(diff/7)%WEEKS.length:0;
 const curD=diff>=0?diff%7:-1;
 let wk=curW;
-const m=location.hash.match(/^#tuan-([1-4])$/);if(m)wk=+m[1]-1;
+const m=location.hash.match(/^#tuan-(\d+)$/);if(m&&+m[1]>=1&&+m[1]<=WEEKS.length)wk=+m[1]-1;
 document.getElementById('sched').innerHTML=SCHED.map(s=>`<li class="${s[3]?'eat':''}"><span class="t">${s[0]}</span><div><b>${esc(s[1])}</b>${s[2]?`<small>${esc(s[2])}</small>`:''}</div></li>`).join('');
 const card=(id,r)=>`<article class="rc" id="${id}"><figure>${r.img&&pic(r.img)?`<img src="${pic(r.img)}" alt="${esc(r.n)}" loading="lazy"><figcaption>Ảnh: <a href="${DMX+r.src}" target="_blank" rel="noopener">Điện Máy Xanh</a></figcaption>`:''}</figure><div class="in"><h3>${esc(r.n)}</h3><span class="tag o">${esc(r.p)}</span>${r.soft?'<span class="tag">bữa mềm, tự xúc thìa</span>':''}<h4>Nguyên liệu</h4><ul>${r.ing.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${r.st.length?`<h4>Cách làm</h4><ol>${r.st.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}<div class="cut"><b>Cắt cho bé cầm:</b> ${esc(r.cut)}</div>${r.note?`<div class="warn">${esc(r.note)}</div>`:''}</div></article>`;
 document.getElementById('sides').innerHTML=SIDES.map((r,i)=>card('phu-'+i,r)).join('');
@@ -217,19 +217,19 @@ function render(){
  document.getElementById('chips').innerHTML=WEEKS.map((_,i)=>`<button class="chip" aria-pressed="${i===wk}" data-w="${i}">Tuần ${i+1}</button>`).join('')+`<span class="now">Tuần này: tuần ${curW+1}</span>`;
  const all=[...W.b,...W.m,W.s];
  const trayEl=document.getElementById('tray');trayEl.innerHTML=all.filter(k=>R[k].img).slice(0,6).map(k=>`<a href="#r-${k}"><img src="${pic(R[k].img)}" alt=""><span>${esc(R[k].n)}</span></a>`).join('');trayEl.style.display=trayEl.innerHTML?'':'none';
- const cyc=Math.max(0,Math.floor(diff/28));
- const s0=new Date(START);s0.setDate(s0.getDate()+cyc*28+wk*7);const s1=new Date(s0);s1.setDate(s1.getDate()+6);
+ const cyc=Math.max(0,Math.floor(diff/(7*WEEKS.length)));
+ const s0=new Date(START);s0.setDate(s0.getDate()+cyc*7*WEEKS.length+wk*7);const s1=new Date(s0);s1.setDate(s1.getDate()+6);
  document.getElementById('wk-title').textContent='Thực đơn tuần '+(wk+1);
  document.getElementById('wk-dates').textContent='Từ '+fmt(s0)+' đến '+fmt(s1)+'. Bấm vào món để xem công thức. Trái cây tuần này: '+F.join(', ')+'.';
  document.getElementById('rc-title').textContent='Công thức tuần '+(wk+1);
- const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>10:00</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}">${r.img?`<img src="${pic(r.img)}" alt="">`:'<i>🍽️</i>'}<div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
+ const row=(lab,k,extra)=>{if(!k)return `<div class="meal"><i>16:15</i><div><small>${lab}</small><b>${esc(extra)}</b></div></div>`;const r=R[k];return `<a class="meal" href="#r-${k}">${r.img?`<img src="${pic(r.img)}" alt="">`:'<i>🍽️</i>'}<div><small>${lab}</small><b>${esc(r.n)}</b>${r.soft?'<span class="soft">mềm</span>':''}</div></a>`};
  document.getElementById('days').innerHTML=W.days.map((p,d)=>{const fr=F[d%2].charAt(0).toUpperCase()+F[d%2].slice(1);const snack=d%2?`${fr} + sữa chua không đường`:fr;
   return `<div class="day ${wk===curW&&d===curD?'today':''}"><h3>${DAYN[d]}<em>${wk===curW&&d===curD?'hôm nay':''}</em></h3>${row('Sáng',p[0])}${row('Trưa',p[1])}${row('Bữa phụ',null,snack)}${row('Tối',p[2])}</div>`}).join('');
  document.getElementById('recipes').innerHTML=all.map(k=>card('r-'+k,R[k])).join('');
 }
 render();
 document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b)return;wk=+b.dataset.w;history.replaceState(null,'','#tuan-'+(wk+1));render()});
-window.addEventListener('hashchange',()=>{const h=location.hash.match(/^#tuan-([1-4])$/);if(h){wk=+h[1]-1;render()}});
+window.addEventListener('hashchange',()=>{const h=location.hash.match(/^#tuan-(\d+)$/);if(h&&+h[1]>=1&&+h[1]<=WEEKS.length){wk=+h[1]-1;render()}});
 }).catch(()=>{document.getElementById("days").textContent="Không tải được thực đơn (menu.json)."});
 }
 </script>
